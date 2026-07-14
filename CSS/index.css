@@ -239,3 +239,17 @@
     min-height: 200px; /* 모바일에서는 세로 길이를 조금 줄임 */
   }
 }
+
+/* 드롭다운 메뉴 박스를 부모 요소(PROJECTS)의 중앙에 위치시킴 */
+.nav-item.dropdown .dropdown-menu {
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 100px; /* 박스 너비가 너무 넓다면 이 값을 조절하세요 */
+    margin-top: 0;    /* 메뉴와의 간격 조절 */
+}
+
+/* 드롭다운 내부의 텍스트를 가운데 정렬 */
+.nav-item.dropdown .dropdown-item {
+    text-align: center;
+    font-weight: normal !important;
+}
