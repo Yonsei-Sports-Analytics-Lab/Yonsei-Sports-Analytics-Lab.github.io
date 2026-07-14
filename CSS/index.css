@@ -240,6 +240,20 @@
   }
 }
 
+/* 창 크기가 줄어들어도 드롭다운이 아래를 밀어내지 않고 위로 덮도록 설정 */
+@media (max-width: 991px) {
+    .navbar-nav .dropdown-menu {
+        position: absolute !important; /* 공간을 차지하지 않고 공중에 뜨도록 강제 설정 */
+        z-index: 1050; /* 사진 등 다른 요소들보다 무조건 맨 위에 오도록 우선순위 높임 */
+        background-color: #fff; /* 배경색 흰색으로 유지 */
+        
+        /* 중앙 정렬 유지 (이전에 설정한 값) */
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        margin-top: 0;
+    }
+}
+
 /* 드롭다운 메뉴 박스를 부모 요소(PROJECTS)의 중앙에 위치시킴 */
 .nav-item.dropdown .dropdown-menu {
     left: 50%;
