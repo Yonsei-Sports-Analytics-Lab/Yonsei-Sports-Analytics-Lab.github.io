@@ -13,7 +13,7 @@
   --gold: #ffc233;           /* YSAL 엠블럼의 골드 */
   --navy: #1b2466;           /* YSAL 엠블럼의 네이비 */
   --sans: "Pretendard Variable", "Pretendard", -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --mono: var(--sans);   /* 고정폭 글꼴 대신 Pretendard + 고정폭 숫자 */
   --max: 1240px;
   --radius: 18px;
 }
@@ -564,3 +564,18 @@ body.modal-lock { overflow: hidden; }
   .pillnav a.active { background: none; color: var(--text); }
   .pillnav a.active::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 2px; height: 2px; border-radius: 2px; background: var(--gold); }
 }
+
+/* v9: 고정폭 글꼴 제거 — 숫자는 tabular-nums로 자릿수 정렬 */
+body { font-variant-numeric: tabular-nums; }
+.dday, .rbar-dday, .timeline li .now-tag, .timeline li time, .sc-v, .sc-t, .sched ul, .semesters a, .arc-row a.f,
+.filters button sup, .program .label, .team .num, .marquee span { letter-spacing: 0; }
+.dday, .rbar-dday { font-weight: 800; }
+.status { letter-spacing: 0; }
+.timeline li time { font-size: 15px; font-weight: 600; }
+.sc-v { font-size: 15px; font-weight: 700; }
+.sc-t { font-size: 13.5px; font-weight: 600; }
+.sched ul { font-size: 14.5px; }
+.arc-row a.f { font-weight: 600; }
+.act-grid.two { grid-template-columns: repeat(2, 1fr); }
+.act-grid.two .event img { aspect-ratio: 16 / 10; }
+@media (max-width: 820px) { .act-grid.two { grid-template-columns: 1fr; } }
