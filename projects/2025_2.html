@@ -1,179 +1,715 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 <head>
     <meta charset="UTF-8" />
-    <title>Yonsei Sports Analytics Lab</title>
-    
-    <!-- bootstrap -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-    <!-- CSS 파일 -->
-    <link rel="stylesheet" href="../CSS/index.css">
-    <link rel="stylesheet" href="../CSS/project.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>2025-2 프로젝트 · YSAL</title>
+    <meta name="description" content="연세대학교 최초의 스포츠 통계 분석 학회, Yonsei Sports Analytics Lab(YSAL)" />
+    <meta name="theme-color" content="#050507" />
+    <link rel="icon" href="/images/YSAL_logo_1.png" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/CSS/home.css">
 </head>
+
 <body>
-    <nav class="navbar navbar-expand-lg navbar-light" style="background-color: #e3f2fd">
-        <img src="../images/YSAL_logo_1.png" class="ysal_logo" alt="ysal_logo">
-        <a class="navbar-logo" href="../">Yonsei Sports Analytics Lab</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav mr-auto d-flex flex-row w-100 justify-content-around">
-            <!-- navbar items -->
-                <li class="nav-item">
-                    <a class="nav-about" href="/about">ABOUT<span class="sr-only">(current)</span></a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-teams" href="/teams">TEAMS</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-members" href="/activities">ACTIVITIES</a>
-                </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-projects dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        PROJECTS
-                    </a>
-                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <a class="dropdown-item" href="/projects/2026_2">2026-2</a>
-                        <a class="dropdown-item" href="/projects/2026_1">2026-1</a>
-                        <a class="dropdown-item" href="/projects/2025_2">2025-2</a>
-                        <a class="dropdown-item" href="/projects/2025_1">2025-1</a>
-                        <a class="dropdown-item" href="/projects/2024_2">2024-2</a>
-                        <a class="dropdown-item" href="/projects/2024_1">2024-1</a>
-                        <a class="dropdown-item" href="/projects/2023_1">2023-1</a>
-                    </div>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-apply dynamic-apply-link" href="#" target="_blank">APPLY</a>
-                </li>
-                
-            <!-- <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                Dropdown
-                </a>
-                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                <a class="dropdown-item" href="#">About</a>
-                <a class="dropdown-item" href="#">Another action</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Something else here</a>
-                </div>
-            </li> -->
-            <!-- <li class="nav-item">
-                <a class="nav-link disabled" href="#">Disabled</a>
-            </li> -->
-            </ul>
+    <header class="header solid" id="header">
+        <a class="brand" href="/" aria-label="YSAL 홈">
+            <img src="/images/YSAL_logo_1.png" alt="">
+            <span class="brand-text"><b>YSAL</b><span>Yonsei Sports Analytics Lab</span></span>
+        </a>
+        <nav class="pillnav" aria-label="주 메뉴">
+            <a href="/about">About</a>
+            <a href="/teams/">Teams</a>
+            <a href="/activities">Activities</a>
+            <a href="/projects/" class="active" aria-current="page">Projects</a>
+            <a href="/#recruit">Recruit</a>
+        </nav>
+        <div class="header-cta">
+            <a class="btn btn-gold dynamic-apply-link" href="#" target="_blank" rel="noopener">지원하기</a>
+            <button class="burger" id="burger" aria-label="메뉴" aria-expanded="false"><span></span></button>
         </div>
-    </nav>
+    </header>
 
-    <section class="projects-section">
-        <div class="year-header">2025-2</div>
-
-        <div class="project-list">
-
-            <div class="project-item">
-                <div class="project-image">
-                    <img src="../images/projects/7th_Clustering_Defending_Styles.png" alt="Clustering Defending Styles">
-                </div>
-                <div class="project-info">
-                    <a href="https://drive.google.com/file/d/1BNE3ZGoUa197LjRaWBYJyaR2eZ2SHnrx/view?usp=sharing" class="project-title" target="_blank">EURO 2020 수비 패턴 군집화 및 효율성 분석</a>
-                    <p class="project-members">박성민, 백예주, 박종화, 이민재, 이승후, 전유진</p>
-                    <p class="project-venue"><em>YSAL 2025-2 Semester 2nd Team Project(Soccer)</em>, 2025.</p>
+    <main>
+        <section class="subhero">
+            <div class="wrap">
+                <p class="label crumb"><a href="/">Home</a><span>/</span><span class="star">✦</span> Projects</p>
+                <h1>PROJECTS<span class="sparkle">✦✦</span></h1>
+                <p class="lede">2023년부터 지금까지 YSAL이 만든 67개의 분석 프로젝트입니다. 학기와 종목으로 골라 보고, 보고서 원문을 바로 열어 볼 수 있어요.</p>
+            </div>
+        </section>
+        <div class="arc-tools">
+            <div class="wrap">
+                <div class="arc-row scroll" role="group" aria-label="학기 선택"><a class="f" href="/projects/" data-sem="all">전체 67</a><a class="f" href="/projects/2026_2" data-sem="2026_2">2026-2</a><a class="f" href="/projects/2026_1" data-sem="2026_1">2026-1</a><a class="f" href="/projects/2025_2" data-sem="2025_2">2025-2</a><a class="f" href="/projects/2025_1" data-sem="2025_1">2025-1</a><a class="f" href="/projects/2024_2" data-sem="2024_2">2024-2</a><a class="f" href="/projects/2024_1" data-sem="2024_1">2024-1</a><a class="f" href="/projects/2023_1" data-sem="2023_1">2023-1</a></div>
+                <div class="arc-row">
+                    <div class="filters arc-row scroll" role="group" aria-label="종목 필터"><button data-sport="all">전체 종목</button><button data-sport="soccer">축구<sup>19</sup></button><button data-sport="basketball">농구<sup>16</sup></button><button data-sport="baseball">야구<sup>19</sup></button><button data-sport="esports">이스포츠<sup>13</sup></button></div>
+                    <label class="arc-search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="arcSearch" type="search" placeholder="제목, 이름으로 검색" aria-label="프로젝트 검색"></label>
                 </div>
             </div>
-
-            <div class="project-item">
-                <div class="project-image">
-                    <img src="../images/projects/7th_Basketball_Insighting.png" alt="Basketball Insighting">
-                </div>
-                <div class="project-info">
-                    <a href="https://drive.google.com/file/d/10cfBV9UA_2D0YGZzsntEZiUsa6Xok8Mr/view?usp=sharing" class="project-title" target="_blank">삼성 썬더스 데이터 기반 인사이트 전달</a>
-                    <p class="project-members">전희망, 박서진, 송준영, 이든</p>
-                    <p class="project-venue"><em>YSAL 2025-2 Semester 2nd Team Project(Basketball)</em>, 2025.</p>
-                </div>
+        </div>
+        <section class="wrap" style="padding-bottom:100px">
+            <p class="arc-meta label"><span><b id="arcCount">67</b>개 프로젝트</span><span>최신순</span></p>
+            <div id="archive" data-initial-sem="2025_2">
+                <div class="arc-sem" data-sem-head="2026_2"><h2>2026-2</h2><span class="label">9개</span></div>
+                <a class="arc-item" href="https://drive.google.com/file/d/1M245vFGH8M3vBSwhPLo-JgZFi7Zjtonh/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_2" data-sport="soccer" data-text="처음 만나는 상대, 데이터로 준비하는 움직임 - 뒤셀도르프 상대 5경기로 찾는 바이에른 뮌헨의 빌드업 오프더볼 움직임 권남현, 김진하, 이승후, 박수민, 박재휘, 윤천주, 장인호, 추덕인 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/9th_2nd_soccer_1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2026-2 · 2nd</span></div>
+                        <h3>처음 만나는 상대, 데이터로 준비하는 움직임 - 뒤셀도르프 상대 5경기로 찾는 바이에른 뮌헨의 빌드업 오프더볼 움직임</h3>
+                        <p class="members">권남현, 김진하, 이승후, 박수민, 박재휘, 윤천주, 장인호, 추덕인</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1zNLThfZ0tex4eGgaRrStUTGgQp-hOwXS/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="esports" data-text="ysal x 농심 이스포츠 아카데미 - 미니언 웨이브, 인접도 기반 운영 분석 백준승, 홍의권, 강다연, 엄찬용, 이정현, 심승원 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/9th_2nd_esports_1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2026-2 · 2nd</span></div>
+                        <h3>YSAL X 농심 이스포츠 아카데미 - 미니언 웨이브, 인접도 기반 운영 분석</h3>
+                        <p class="members">백준승, 홍의권, 강다연, 엄찬용, 이정현, 심승원</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1R8XLUORK3l9_GyO2RXAw8DP84uK06xRD/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="baseball" data-text="한 바퀴 돌면 털린다? - 타순 순회(tto)와 선발투수 성적 변화 이범석, 최범근, 김민정, 김의한, 이수아 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/9th_2nd_baseball_1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2026-2 · 2nd</span></div>
+                        <h3>한 바퀴 돌면 털린다? - 타순 순회(TTO)와 선발투수 성적 변화</h3>
+                        <p class="members">이범석, 최범근, 김민정, 김의한, 이수아</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1oFxjQZ_PeCTcOdxAi1g4T9LhxMDaAyR4/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="baseball" data-text="내야판 jump - 유격수 땅볼 수비 지표 이인규, 곽동윤, 김찬영, 윤주성, 윤의진 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/9th_2nd_baseball_2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2026-2 · 2nd</span></div>
+                        <h3>내야판 Jump - 유격수 땅볼 수비 지표</h3>
+                        <p class="members">이인규, 곽동윤, 김찬영, 윤주성, 윤의진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1YlcCWBVdj5y8YlBJ5k7gmlLd5QCyEUFQ/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="soccer" data-text="극장골 직전, 무엇이 달라지는가? - 경기 막판 공격/수비 지표 변화와 실점의 관련성 권남현, 김진하, 박재휘, 장인호 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/9th_1st_soccer_1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2026-2 · 1st</span></div>
+                        <h3>극장골 직전, 무엇이 달라지는가? - 경기 막판 공격/수비 지표 변화와 실점의 관련성</h3>
+                        <p class="members">권남현, 김진하, 박재휘, 장인호</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1uwog2l4MhDaJ4ocCfgZkMCUR3ytTSU1P/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="soccer" data-text="딥러닝 모델을 활용한 페널티킥 방향 예측 이승후, 윤천주, 추덕인, 박수민 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/9th_1st_soccer_2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2026-2 · 1st</span></div>
+                        <h3>딥러닝 모델을 활용한 페널티킥 방향 예측</h3>
+                        <p class="members">이승후, 윤천주, 추덕인, 박수민</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1vI7WSb58DdkOdSCGgUqXYuYV9na8A-jf/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="baseball" data-text="pitch twin: 패스트볼 레퍼토리 기반 유사 투수 탐색 최범근, 윤주성, 김의한, 이수아, 윤의진 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/9th_1st_baseball_1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2026-2 · 1st</span></div>
+                        <h3>PITCH TWIN: 패스트볼 레퍼토리 기반 유사 투수 탐색</h3>
+                        <p class="members">최범근, 윤주성, 김의한, 이수아, 윤의진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1ou9uvxewJCVkh3TFsyaKE8lJqJ6ZuFqQ/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="baseball" data-text="장타를 맞은 투수는 그 구종을 피하는가? 곽동윤, 김민정, 김찬영, 이범석, 이인규 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/9th_1st_baseball_2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2026-2 · 1st</span></div>
+                        <h3>장타를 맞은 투수는 그 구종을 피하는가?</h3>
+                        <p class="members">곽동윤, 김민정, 김찬영, 이범석, 이인규</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1QAn9DjabdimAtizHJ1CIE7rcyi0sg91i/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="esports" data-text="ysal x 농심 이스포츠 아카데미 - 미니맵 트래킹 및 포지션 간 인접도 분석을 통한 nsa 전술 분석 백준승, 강다연, 심승원, 엄찬용, 이정현, 홍의권 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/9th_1st_esports_1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2026-2 · 1st</span></div>
+                        <h3>YSAL X 농심 이스포츠 아카데미 - 미니맵 트래킹 및 포지션 간 인접도 분석을 통한 NSA 전술 분석</h3>
+                        <p class="members">백준승, 강다연, 심승원, 엄찬용, 이정현, 홍의권</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <div class="arc-sem" data-sem-head="2026_1"><h2>2026-1</h2><span class="label">9개</span></div>
+                <a class="arc-item" href="https://drive.google.com/file/d/1fPKBhgPULFCS0T2e-8xMBzWdnM5SJefh/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="basketball" data-text="서울 삼성 썬더스 25-26 시즌 결산 보고서 - 수비 및 라인업 운영 분석을 중심으로 최민성, 박종락, 한원빈, 이창엽, 최승혁, 천휘 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/8th_samsung_defending.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2026-1 · 2nd</span></div>
+                        <h3>서울 삼성 썬더스 25-26 시즌 결산 보고서 - 수비 및 라인업 운영 분석을 중심으로</h3>
+                        <p class="members">최민성, 박종락, 한원빈, 이창엽, 최승혁, 천휘</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1Wi_fGpo26j8fkdF85hWb4SEA7weLsMPM/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="basketball" data-text="kbl 외국인 선수 2명 동시 출전 대비 b.league 벤치마킹 및 삼성 썬더스 외국인 선수 조합 전략 제안 박서진, 남의서, 권수연, 엽미여, 이종서 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/8th_B_League_benchmarking.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2026-1 · 1st &amp; 2nd</span></div>
+                        <h3>KBL 외국인 선수 2명 동시 출전 대비 B.League 벤치마킹 및 삼성 썬더스 외국인 선수 조합 전략 제안</h3>
+                        <p class="members">박서진, 남의서, 권수연, 엽미여, 이종서</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1TOTW3Cbc4_j1mugxkyM23LQBLQNY_z0F/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="esports" data-text="lol 프로 경기 데이터 기반 신규 성과지표 개발 박진우, 백준승, 유예진, 이건희, 이정현 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/8th_lol_indexing.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2026-1 · 2nd</span></div>
+                        <h3>LOL 프로 경기 데이터 기반 신규 성과지표 개발</h3>
+                        <p class="members">박진우, 백준승, 유예진, 이건희, 이정현</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1_XLqnGUYEvpmtGj5P3lOYXYe1F70qL9l/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="soccer" data-text="페이즈별 포메이션 추천 시스템 권남현, 김진하, 백예주, 이민재, 이한서 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/8th_formation.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2026-1 · 2nd</span></div>
+                        <h3>페이즈별 포메이션 추천 시스템</h3>
+                        <p class="members">권남현, 김진하, 백예주, 이민재, 이한서</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1UkE2z0TZD5tWYiqRpLNRK907wrs7I1Fm/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="baseball" data-text="lstm을 활용한 구종 예측 모델 김유찬, 김정진, 이범석, 최범근 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/8th_lstm_prediction.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2026-1 · 1st</span></div>
+                        <h3>LSTM을 활용한 구종 예측 모델</h3>
+                        <p class="members">김유찬, 김정진, 이범석, 최범근</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1zZvrnq9t2cRhyWqfI4i1h8DhBF5WDquQ/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="baseball" data-text="타격 유형별 에이징 커브 분석 문여준, 송유찬, 윤주성, 이인규, 지혜온 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/8th_aging_curve.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2026-1 · 1st</span></div>
+                        <h3>타격 유형별 에이징 커브 분석</h3>
+                        <p class="members">문여준, 송유찬, 윤주성, 이인규, 지혜온</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1_odVCW2NQR0mcXZ43kUqWR7hC0WA637r/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="soccer" data-text="선수 클러스터링 기반 팀 스타일 비교 및 이적 추천 시스템 권남현, 김진하, 백예주, 이민재, 이한서 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/8th_transfer_recommendation.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2026-1 · 1st</span></div>
+                        <h3>선수 클러스터링 기반 팀 스타일 비교 및 이적 추천 시스템</h3>
+                        <p class="members">권남현, 김진하, 백예주, 이민재, 이한서</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1sh-lw7owKJrDdmlAVnf9ieRGqUKSYEPr/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="basketball" data-text="삼성 썬더스 턴오버 분석 최민성, 박종락, 한원빈, 이창엽, 최성혁, 천휘 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/8th_samsung_turnover.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2026-1 · 1st</span></div>
+                        <h3>삼성 썬더스 턴오버 분석</h3>
+                        <p class="members">최민성, 박종락, 한원빈, 이창엽, 최성혁, 천휘</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1wJDXvDO35HIU5I7wgKyHg4Byh3jAXSL5/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="esports" data-text="lol 프로 선수의 해외 리그 이적 시 지표 예측 모델 개발 박진우, 백준승, 유예진, 이건희, 이정현 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/8th_lol_transfer.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2026-1 · 1st</span></div>
+                        <h3>LOL 프로 선수의 해외 리그 이적 시 지표 예측 모델 개발</h3>
+                        <p class="members">박진우, 백준승, 유예진, 이건희, 이정현</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <div class="arc-sem" data-sem-head="2025_2"><h2>2025-2</h2><span class="label">7개</span></div>
+                <a class="arc-item" href="https://drive.google.com/file/d/1BNE3ZGoUa197LjRaWBYJyaR2eZ2SHnrx/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_2" data-sport="soccer" data-text="euro 2020 수비 패턴 군집화 및 효율성 분석 박성민, 백예주, 박종화, 이민재, 이승후, 전유진 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/7th_Clustering_Defending_Styles.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2025-2 · 2nd</span></div>
+                        <h3>EURO 2020 수비 패턴 군집화 및 효율성 분석</h3>
+                        <p class="members">박성민, 백예주, 박종화, 이민재, 이승후, 전유진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/10cfBV9UA_2D0YGZzsntEZiUsa6Xok8Mr/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_2" data-sport="basketball" data-text="삼성 썬더스 데이터 기반 인사이트 전달 전희망, 박서진, 송준영, 이든 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/7th_Basketball_Insighting.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2025-2 · 2nd</span></div>
+                        <h3>삼성 썬더스 데이터 기반 인사이트 전달</h3>
+                        <p class="members">전희망, 박서진, 송준영, 이든</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1HlBZUIZnAQeyKMt9zGH76RFlFee1Ryww/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_2" data-sport="esports" data-text="배틀그라운드 승리 기여 요인 분석 및 실시간 승률 예측 모델 개발 김정민, 손예인, 박진우, 유예진 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/7th_PUBG_model.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2025-2 · 2nd</span></div>
+                        <h3>배틀그라운드 승리 기여 요인 분석 및 실시간 승률 예측 모델 개발</h3>
+                        <p class="members">김정민, 손예인, 박진우, 유예진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/14UbqUEhM7Fw-dyaOUXWTSNFuQcMkxqFK/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_2" data-sport="esports" data-text="lol 드래프트 추천 모델: 솔랭 데이터 기반 김정민, 손예인, 박진우, 유예진 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/7th_draft_recommendation.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2025-2 · 1st</span></div>
+                        <h3>LoL 드래프트 추천 모델: 솔랭 데이터 기반</h3>
+                        <p class="members">김정민, 손예인, 박진우, 유예진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1frP1gda7GzNJY-n4gm8vDjx2jfiCfc7x/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_2" data-sport="soccer" data-text="first touch matters: 공간적 맥락을 활용한 코너킥 첫 터치 예측 모델 박성민, 백예주, 박종화, 이민재, 이승후, 전유진 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/7th_cornerkick_prediction.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2025-2 · 1st</span></div>
+                        <h3>FIRST TOUCH MATTERS: 공간적 맥락을 활용한 코너킥 첫 터치 예측 모델</h3>
+                        <p class="members">박성민, 백예주, 박종화, 이민재, 이승후, 전유진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1yC7yvR6I9AFVft_Obt0ChMpkZ8fHbpqn/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_2" data-sport="basketball" data-text="리그 간 주요 농구 지표 환산모델 개발 최민성, 이든, 박서진, 최승혁 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/7th_Basketball_Indexing.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2025-2 · 1st</span></div>
+                        <h3>리그 간 주요 농구 지표 환산모델 개발</h3>
+                        <p class="members">최민성, 이든, 박서진, 최승혁</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1-dhiXSzeDWyyTVwAt4SsFKgUZoF8rFho/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_2" data-sport="basketball" data-text="advanced position reclassification and lineup analysis 전희망, 송준영, 이종서, 이창엽 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/7th_Position_Reclassification.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2025-2 · 1st</span></div>
+                        <h3>Advanced Position Reclassification and Lineup Analysis</h3>
+                        <p class="members">전희망, 송준영, 이종서, 이창엽</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <div class="arc-sem" data-sem-head="2025_1"><h2>2025-1</h2><span class="label">11개</span></div>
+                <a class="arc-item" href="https://drive.google.com/file/d/1eyvjM7pgw6NLJw7D09MGSQqan0n6YR5E/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="soccer" data-text="중계영상으로부터 트랙킹 데이터를 추출하는 파이프라인 개발 박성민, 이재현, 이준영, 진영웅, 장진호, 장찬주, 전유진 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/6th_Fitogether.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2025-1 · 2nd</span></div>
+                        <h3>중계영상으로부터 트랙킹 데이터를 추출하는 파이프라인 개발</h3>
+                        <p class="members">박성민, 이재현, 이준영, 진영웅, 장진호, 장찬주, 전유진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1c1irKDnm831f_zj_P8a3iWTjDgWeFlN2/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="esports" data-text="lck cl 통계 기반 콜업 후보 스코어링 및 콜업 후 lck 성과 예측 김정민, 손예인, 이성훈, 탁지호 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/6th_LCK_CL_Call_Up.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2025-1 · 2nd</span></div>
+                        <h3>LCK CL 통계 기반 콜업 후보 스코어링 및 콜업 후 LCK 성과 예측</h3>
+                        <p class="members">김정민, 손예인, 이성훈, 탁지호</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1rKHEvVNknnzB2taF4pBYGfp92RorblXs/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="basketball" data-text="human learning is all you need team basketball 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/6th_Human_Learning_is_All_You_Need.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2025-1 · 2nd</span></div>
+                        <h3>Human Learning is All You Need</h3>
+                        <p class="members">Team Basketball</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1csRyrf6Na0MlvhIr6jvVeEX3_ZD-hV_W/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="baseball" data-text="체크 스윙 판독 시스템 이지용, 이정민, 정다은, 최진혁 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/6th_Swing_Judgement.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2025-1 · 2nd</span></div>
+                        <h3>체크 스윙 판독 시스템</h3>
+                        <p class="members">이지용, 이정민, 정다은, 최진혁</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1TGi95A_AmlLoGnkgPt9PottNLEvJ1rXf/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="baseball" data-text="skeleton-to-swing: 상체 움직임이 배트 스윙에 미치는 영향 분석 정희주, 이동현, 김유찬 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/6th_Skeleton_to_Swing.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2025-1 · 2nd</span></div>
+                        <h3>Skeleton-to-Swing: 상체 움직임이 배트 스윙에 미치는 영향 분석</h3>
+                        <p class="members">정희주, 이동현, 김유찬</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1E_Dxq-6jDwme1EoJNRLSozZSBKCNssKh/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="soccer" data-text="중계 영상에서 트래킹 데이터 추출 모델링 장진호, 이재현, 진영웅, 정찬주, 박성민, 전유진 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/6th_OpenCV.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2025-1 · 1st</span></div>
+                        <h3>중계 영상에서 트래킹 데이터 추출 모델링</h3>
+                        <p class="members">장진호, 이재현, 진영웅, 정찬주, 박성민, 전유진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1Of_NyA5-z3p2dyWtAxGamNhhGJw9mn-4/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="esports" data-text="lol 솔랭 데이터를 바탕으로 프로 선수 평가 지표 제작 이성훈, 손예인, 탁지호, 김정민 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/6th_LOL_Indexing.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2025-1 · 1st</span></div>
+                        <h3>LOL 솔랭 데이터를 바탕으로 프로 선수 평가 지표 제작</h3>
+                        <p class="members">이성훈, 손예인, 탁지호, 김정민</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1ot9mG1ftKDKwyOmYs-3ga3RPsbbcwrlW/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="basketball" data-text="project code: kbl draft report 권수연, 전희망, 고석영, 김진하 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/6th_KBL_Draft_Report.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2025-1 · 1st</span></div>
+                        <h3>Project Code: KBL Draft Report</h3>
+                        <p class="members">권수연, 전희망, 고석영, 김진하</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/15DYEVmgkW2SSfMKAOfdYvVpcCyBbpLpd/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="basketball" data-text="삼성 썬더스 reclassifying position 보강 및 fa 준비 박진우, 이용호, 남의서, 이든 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/6th_Samsung_Reclassifying_Position_FA.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2025-1 · 1st</span></div>
+                        <h3>삼성 썬더스 Reclassifying Position 보강 및 FA 준비</h3>
+                        <p class="members">박진우, 이용호, 남의서, 이든</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1n6QWtnifezp4WtcPsGE0cf4NTxESnTg9/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="baseball" data-text="kbo 리그 선수들의 fa 금액 예측 김유찬, 이동현, 정다은, 최진혁 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/6th_Baseball_Fa_Prediction.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2025-1 · 1st</span></div>
+                        <h3>KBO 리그 선수들의 FA 금액 예측</h3>
+                        <p class="members">김유찬, 이동현, 정다은, 최진혁</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/12qKwb7DwtcbarswhHoekZSCj_2B-s6lm/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_1" data-sport="baseball" data-text="베이지안 접근을 활용한 타순 반복 효과 분석 이지용, 이준영, 이정민, 정희주 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/6th_Baseball_Bayesian.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2025-1 · 1st</span></div>
+                        <h3>베이지안 접근을 활용한 타순 반복 효과 분석</h3>
+                        <p class="members">이지용, 이준영, 이정민, 정희주</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <div class="arc-sem" data-sem-head="2024_2"><h2>2024-2</h2><span class="label">10개</span></div>
+                <a class="arc-item" href="https://drive.google.com/file/d/1JQ-__NxyDyCLaXbgFc3Nz0mWuFEJPe6J/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_2" data-sport="soccer" data-text="improving the performance of jersey number recognition in football videos 왕재혁, 김지윤, 손호연, 이재현, 장진호, 진영웅 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/5th_soccer_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2024-2 · 2nd</span></div>
+                        <h3>Improving the Performance of Jersey Number Recognition in Football Videos</h3>
+                        <p class="members">왕재혁, 김지윤, 손호연, 이재현, 장진호, 진영웅</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1bvFW20KlOWWXGKMgez9BgJf3ZcU7oT48/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_2" data-sport="esports" data-text="valo-with-llama team e-sports 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/5th_esports_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2024-2 · 2nd</span></div>
+                        <h3>VALO-with-LLAMA</h3>
+                        <p class="members">Team E-Sports</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1MKWnGislOkvD6YRdaakyXetTtag9JOBs/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_2" data-sport="basketball" data-text="삼성 썬더스 라인업 분석 최민성, 박종락, 이하나, 조혜래, 남의서 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/5th_basketball_b_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2024-2 · 2nd</span></div>
+                        <h3>삼성 썬더스 라인업 분석</h3>
+                        <p class="members">최민성, 박종락, 이하나, 조혜래, 남의서</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1we6Ccqzv5yRrHjXoDAkSAgbC0xGxD01D/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_2" data-sport="basketball" data-text="삼성 썬더스 xp 분석 박정재, 권수연, 손우진, 이용호, 조요셉, 한원빈 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/5th_basketball_a_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2024-2 · 2nd</span></div>
+                        <h3>삼성 썬더스 xP 분석</h3>
+                        <p class="members">박정재, 권수연, 손우진, 이용호, 조요셉, 한원빈</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1Pa1x9Ux_gVVG2NrgGDP3k5zD02V75cB6/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_2" data-sport="baseball" data-text="kbo 명예의 전당 선수 예측 - ann과 쌍대비교행렬을 통해 이태후, 박진우, 김지원, 이환욱 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/5th_baseball_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2024-2 · 2nd</span></div>
+                        <h3>KBO 명예의 전당 선수 예측 - ANN과 쌍대비교행렬을 통해</h3>
+                        <p class="members">이태후, 박진우, 김지원, 이환욱</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1y_Ys1uOHY8vyJ3Ub0Pi-VW5ag2TlKAGk/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_2" data-sport="soccer" data-text="bayes-xg: 베이지안 접근 방식을 활용한 xg 모델 확장 왕재혁, 김지윤, 손호연, 이재현, 장진호, 진영웅 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/5th_soccer_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2024-2 · 1st</span></div>
+                        <h3>Bayes-xG: 베이지안 접근 방식을 활용한 xG 모델 확장</h3>
+                        <p class="members">왕재혁, 김지윤, 손호연, 이재현, 장진호, 진영웅</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1c___wOuXXy1sqBSziBqD5_Xkqa-D66BZ/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_2" data-sport="esports" data-text="발로란트 크레드 전략 분석 team e-sports 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/5th_esports_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2024-2 · 1st</span></div>
+                        <h3>발로란트 크레드 전략 분석</h3>
+                        <p class="members">Team E-Sports</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1ICiuQCepJLKFeu7-j7QAypSeJUbquwA-/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_2" data-sport="basketball" data-text="reclassifying positions(ysal x samsung thunders) 남의서, 박종락, 송화윤, 이하나, 조혜래, 최민성 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/5th_basketball_a_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2024-2 · 1st</span></div>
+                        <h3>Reclassifying Positions(YSAL X Samsung Thunders)</h3>
+                        <p class="members">남의서, 박종락, 송화윤, 이하나, 조혜래, 최민성</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1VIeE1CLQaO5WD9AUCgV9Q7jBdc7m1Obb/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_2" data-sport="baseball" data-text="pitcher clustering &amp; strengthening strategy proposal for arizona pitchers 김지원, 박진우, 이태후, 이환욱 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/5th_baseball_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2024-2 · 1st</span></div>
+                        <h3>Pitcher Clustering &amp; Strengthening Strategy Proposal for Arizona Pitchers</h3>
+                        <p class="members">김지원, 박진우, 이태후, 이환욱</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1CA36aGTrHPmTpsx0AGumqs9EYVhBArCu/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_2" data-sport="basketball" data-text="sequence data analysis(ysal x samsung thunders) 권수연, 박정재, 손우진, 이용호, 조요셉, 한원빈 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/5th_basketball_b_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2024-2 · 1st</span></div>
+                        <h3>Sequence Data Analysis(YSAL X Samsung Thunders)</h3>
+                        <p class="members">권수연, 박정재, 손우진, 이용호, 조요셉, 한원빈</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <div class="arc-sem" data-sem-head="2024_1"><h2>2024-1</h2><span class="label">11개</span></div>
+                <a class="arc-item" href="https://drive.google.com/file/d/1DTBnXN4q0POzyj7AcYUL0y7ldsqlliEa/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="soccer" data-text="spatial analysis in position play 신범준, 손호연, 이정곤, 윤석민 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/4th_soccer_b_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2024-1 · 2nd</span></div>
+                        <h3>Spatial Analysis in Position Play</h3>
+                        <p class="members">신범준, 손호연, 이정곤, 윤석민</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1HV4_ktY8H8sSIQ-K4JJqFK0rQJ4fqXWg/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="soccer" data-text="rxi: recurrent expected injured 왕재혁, 이두환, 조재관, 김지윤 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/4th_soccer_a_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2024-1 · 2nd</span></div>
+                        <h3>RxI: Recurrent Expected Injured</h3>
+                        <p class="members">왕재혁, 이두환, 조재관, 김지윤</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1mBbBxLQX8AOE_JSddJAEQaRFJW3M5kQd/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="esports" data-text="using gnn as semi-supervised learning for lol win prediction 이종현, 백준오, 김형진, 신금라, 진이서 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/4th_esports_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2024-1 · 2nd</span></div>
+                        <h3>Using GNN as Semi-Supervised Learning for LOL Win Prediction</h3>
+                        <p class="members">이종현, 백준오, 김형진, 신금라, 진이서</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1TdirimjzivnhaqwO95uEvbU7U3ft3V4P/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="baseball" data-text="투수 클러스터링을 통한 최적의 불펜 투수 선정 김수환, 김유경, 김이주, 박진우, 정재훈, 조혜래 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/4th_baseball_b_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2024-1 · 2nd</span></div>
+                        <h3>투수 클러스터링을 통한 최적의 불펜 투수 선정</h3>
+                        <p class="members">김수환, 김유경, 김이주, 박진우, 정재훈, 조혜래</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1s5l90VyGbmIcJhtvquAHWprAZ4c4mJA7/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="baseball" data-text="ideal timing for switching starting pitcher 김지원, 송화윤, 이주원, 이환욱, 전희연, 정현지 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/4th_baseball_a_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2024-1 · 2nd</span></div>
+                        <h3>Ideal Timing for Switching Starting Pitcher</h3>
+                        <p class="members">김지원, 송화윤, 이주원, 이환욱, 전희연, 정현지</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/14XG4L9tyXUvFAZ-fN-lQlUggtd5wXY0f/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="soccer" data-text="rnn 시퀀스 모델링을 이용한 23/24 epl 승부예측 이두환, 이정곤, 손호연, 조재관 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/4th_soccer_b_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2024-1 · 1st</span></div>
+                        <h3>RNN 시퀀스 모델링을 이용한 23/24 EPL 승부예측</h3>
+                        <p class="members">이두환, 이정곤, 손호연, 조재관</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/152ej63Haiez9F2IoFMk7LOP6isC0cNxS/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="soccer" data-text="what&#x27;s important in counterattack? 왕재혁, 신범준, 윤석민, 김지윤 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/4th_soccer_a_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2024-1 · 1st</span></div>
+                        <h3>What&#x27;s important in counterattack?</h3>
+                        <p class="members">왕재혁, 신범준, 윤석민, 김지윤</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1XaidiCJDZ1ynKwqx8jvwTfgZJJi7fEVk/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="esports" data-text="survival analysis for pubg 김형진, 이종현, 신금라, 진이서, 백준오 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/4th_esports_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2024-1 · 1st</span></div>
+                        <h3>Survival Analysis for PUBG</h3>
+                        <p class="members">김형진, 이종현, 신금라, 진이서, 백준오</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/14mPxNqthNQTFeSDqqKBmLfd2V3-Xt1nU/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="baseball" data-text="hitter&#x27;s contract year boost effect &amp; predicted contract size 이주원, 김이주, 정재훈, 이환욱 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/4th_baseball_c_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2024-1 · 1st</span></div>
+                        <h3>Hitter&#x27;s Contract Year Boost Effect &amp; Predicted Contract size</h3>
+                        <p class="members">이주원, 김이주, 정재훈, 이환욱</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/19z7gB5C_3hiQ26HqX98dbZm9MGSbBuPH/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="baseball" data-text="새로운 수비지표를 활용한 수비 능력 평가 김수환, 박진우, 송화윤, 전희연 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/4th_baseball_b_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2024-1 · 1st</span></div>
+                        <h3>새로운 수비지표를 활용한 수비 능력 평가</h3>
+                        <p class="members">김수환, 박진우, 송화윤, 전희연</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1DwK1-iEaKhlxx7W1t31MN3QYQOfZ9k9e/view?usp=sharing" target="_blank" rel="noopener" data-sem="2024_1" data-sport="baseball" data-text="optimal pitch suggestion 김유경, 김지원, 정현지, 조혜래 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/4th_baseball_a_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2024-1 · 1st</span></div>
+                        <h3>Optimal Pitch Suggestion</h3>
+                        <p class="members">김유경, 김지원, 정현지, 조혜래</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <div class="arc-sem" data-sem-head="2023_1"><h2>2023-1</h2><span class="label">10개</span></div>
+                <a class="arc-item" href="https://drive.google.com/file/d/1rEGm4VnY26VxYlnu3eEG2mdtEfO_yA5k/view?usp=sharing" target="_blank" rel="noopener" data-sem="2023_1" data-sport="soccer" data-text="세부 스탯을 활용한 축구 선수의 주급 예측 모델 소재희, 이진호, 전희연, 한지원 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/2nd_soccer_b_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2023-1 · 2nd</span></div>
+                        <h3>세부 스탯을 활용한 축구 선수의 주급 예측 모델</h3>
+                        <p class="members">소재희, 이진호, 전희연, 한지원</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1cHumz-rs_6WV3-BSKG9VeEmVsk54M7Zh/view?usp=sharing" target="_blank" rel="noopener" data-sem="2023_1" data-sport="soccer" data-text="freeze data를 활용한 수비수 위치 최적화 민성우, 신범준, 이준서, 최천규 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/2nd_soccer_a_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2023-1 · 2nd</span></div>
+                        <h3>Freeze Data를 활용한 수비수 위치 최적화</h3>
+                        <p class="members">민성우, 신범준, 이준서, 최천규</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/18nbhAA2TBLw5l6HpiUzPDzf7KNtH5ekm/view?usp=sharing" target="_blank" rel="noopener" data-sem="2023_1" data-sport="esports" data-text="pubg data analysis: based on kaggle competition team e-sports 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/2nd_esports_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2023-1 · 2nd</span></div>
+                        <h3>PUBG Data Analysis: Based on Kaggle Competition</h3>
+                        <p class="members">Team E-Sports</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1qc3ga85DaHSYsalClImJkSdIw7Y5rqSD/view?usp=sharing" target="_blank" rel="noopener" data-sem="2023_1" data-sport="basketball" data-text="michael jordan in modern era 최민성, 김세원, 박민혁, 박종락, 조요셉 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/2nd_basketball_project2-2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2023-1 · 2nd</span></div>
+                        <h3>Michael Jordan in Modern Era</h3>
+                        <p class="members">최민성, 김세원, 박민혁, 박종락, 조요셉</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1z_wZt5Lh15hgzc5nz-k5D8GiVx1UZ8A6/view?usp=sharing" target="_blank" rel="noopener" data-sem="2023_1" data-sport="basketball" data-text="kde shot chart 최민성, 김세원, 박민혁, 박종락, 조요셉 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/2nd_basketball_project2-1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2023-1 · 2nd</span></div>
+                        <h3>KDE shot chart</h3>
+                        <p class="members">최민성, 김세원, 박민혁, 박종락, 조요셉</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1aLoX4qkmu7WikzvbB_dgrWUBeA6BIr0S/view?usp=sharing" target="_blank" rel="noopener" data-sem="2023_1" data-sport="baseball" data-text="kbo 선수의 mlb 진출 성적 예측 team baseball 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/2nd_baseball_project2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2023-1 · 2nd</span></div>
+                        <h3>KBO 선수의 MLB 진출 성적 예측</h3>
+                        <p class="members">Team Baseball</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1SSR8VxofMiRESUi-ORM-mABjXt0UaYve/view?usp=sharing" target="_blank" rel="noopener" data-sem="2023_1" data-sport="soccer" data-text="goal sequence analysis using event-by-event data 소재희, 이준서, 민성우, 전희연 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/2nd_soccer_b_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2023-1 · 1st</span></div>
+                        <h3>Goal Sequence Analysis Using Event-by-Event Data</h3>
+                        <p class="members">소재희, 이준서, 민성우, 전희연</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1GDfHYsA07VLXs-8hcH_6UF_9dWrGZoCe/view?usp=sharing" target="_blank" rel="noopener" data-sem="2023_1" data-sport="soccer" data-text="svm을 활용한 골키퍼 선택 모델 신범준, 이진호, 최천규, 한지원 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/2nd_soccer_a_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2023-1 · 1st</span></div>
+                        <h3>SVM을 활용한 골키퍼 선택 모델</h3>
+                        <p class="members">신범준, 이진호, 최천규, 한지원</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1KKt4zGLkg8bdSs85k9TxwhlUnFBbmyf9/view?usp=sharing" target="_blank" rel="noopener" data-sem="2023_1" data-sport="basketball" data-text="y-rapm: rapm with interaction term 최민성, 김세원, 박민혁, 박종락, 조요셉 농구 basketball">
+                    <div class="arc-thumb"><img src="/images/projects/2nd_basketball_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">2023-1 · 1st</span></div>
+                        <h3>Y-RAPM: RAPM with Interaction Term</h3>
+                        <p class="members">최민성, 김세원, 박민혁, 박종락, 조요셉</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/14cxbLk45Uo7rLEYgTSz36uteoi5a2HKK/view?usp=sharing" target="_blank" rel="noopener" data-sem="2023_1" data-sport="baseball" data-text="k-means clustering을 이용한 kbo 포스트 시즌 상위 타자들의 타격 유형 분석 team baseball 야구 baseball">
+                    <div class="arc-thumb"><img src="/images/projects/2nd_baseball_project1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">2023-1 · 1st</span></div>
+                        <h3>K-Means Clustering을 이용한 KBO 포스트 시즌 상위 타자들의 타격 유형 분석</h3>
+                        <p class="members">Team Baseball</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
             </div>
+            <p class="arc-empty" id="arcEmpty" hidden>조건에 맞는 프로젝트가 없어요.</p>
+        </section>
+    </main>
 
-            <div class="project-item">
-                <div class="project-image">
-                    <img src="../images/projects/7th_PUBG_model.png" alt="PUBG Model">
-                </div>
-                <div class="project-info">
-                    <a href="https://drive.google.com/file/d/1HlBZUIZnAQeyKMt9zGH76RFlFee1Ryww/view?usp=sharing" class="project-title" target="_blank">배틀그라운드 승리 기여 요인 분석 및 실시간 승률 예측 모델 개발</a>
-                    <p class="project-members">김정민, 손예인, 박진우, 유예진</p>
-                    <p class="project-venue"><em>YSAL 2025-2 Semester 2nd Team Project(E-Sports)</em>, 2025.</p>
-                </div>
+    <section class="cta-band" style="border-top:1px solid var(--line)">
+        <div class="wrap">
+            <h2>함께 경기를 읽을<br><span>10기</span>를 찾습니다.</h2>
+            <div class="hero-actions" style="margin-top:0">
+                <a class="btn btn-gold dynamic-apply-link" href="#" target="_blank" rel="noopener">지원하기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                <a class="btn btn-ghost" href="/#recruit">모집 안내</a>
             </div>
-
-            <div class="project-item">
-                <div class="project-image">
-                    <img src="../images/projects/7th_draft_recommendation.png" alt="Draft Recommendation">
-                </div>
-                <div class="project-info">
-                    <a href="https://drive.google.com/file/d/14UbqUEhM7Fw-dyaOUXWTSNFuQcMkxqFK/view?usp=sharing" class="project-title" target="_blank">LoL 드래프트 추천 모델: 솔랭 데이터 기반</a>
-                    <p class="project-members">김정민, 손예인, 박진우, 유예진</p>
-                    <p class="project-venue"><em>YSAL 2025-2 Semester 1st Team Project(E-Sports)</em>, 2025.</p>
-                </div>
-            </div>
-
-            <div class="project-item">
-                <div class="project-image">
-                    <img src="../images/projects/7th_cornerkick_prediction.png" alt="Cornerkick Prediction">
-                </div>
-                <div class="project-info">
-                    <a href="https://drive.google.com/file/d/1frP1gda7GzNJY-n4gm8vDjx2jfiCfc7x/view?usp=sharing" class="project-title" target="_blank">FIRST TOUCH MATTERS: 공간적 맥락을 활용한 코너킥 첫 터치 예측 모델</a>
-                    <p class="project-members">박성민, 백예주, 박종화, 이민재, 이승후, 전유진</p>
-                    <p class="project-venue"><em>YSAL 2025-2 Semester 1st Team Project(Soccer)</em>, 2025.</p>
-                </div>
-            </div>
-
-            <div class="project-item">
-                <div class="project-image">
-                    <img src="../images/projects/7th_Basketball_Indexing.png" alt="Basketball Indexing">
-                </div>
-                <div class="project-info">
-                    <a href="https://drive.google.com/file/d/1yC7yvR6I9AFVft_Obt0ChMpkZ8fHbpqn/view?usp=sharing" class="project-title" target="_blank">리그 간 주요 농구 지표 환산모델 개발</a>
-                    <p class="project-members">최민성, 이든, 박서진, 최승혁</p>
-                    <p class="project-venue"><em>YSAL 2025-2 Semester 1st Team Project(Basketball)</em>, 2025.</p>
-                </div>
-            </div>
-
-            <div class="project-item">
-                <div class="project-image">
-                    <img src="../images/projects/7th_Position_Reclassification.png" alt="Position Reclassification">
-                </div>
-                <div class="project-info">
-                    <a href="https://drive.google.com/file/d/1-dhiXSzeDWyyTVwAt4SsFKgUZoF8rFho/view?usp=sharing" class="project-title" target="_blank">Advanced Position Reclassification and Lineup Analysis</a>
-                    <p class="project-members">전희망, 송준영, 이종서, 이창엽</p>
-                    <p class="project-venue"><em>YSAL 2025-2 Semester 1st Team Project(Basketball)</em>, 2025.</p>
-                </div>
-            </div>
-
         </div>
     </section>
 
-    <div class="page-navigation">
-        <a href="/projects/2026_1" class="nav-arrow prev-arrow">
-            &larr; prev
-        </a>
-        <a href="/projects/2025_1" class="nav-arrow next-arrow">
-            next &rarr;
-        </a>
-    </div>
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer-top">
+                <a class="brand" href="/">
+                    <img src="/images/YSAL_logo_1.png" alt="">
+                    <span class="brand-text"><b>YSAL</b><span>Yonsei Sports Analytics Lab</span></span>
+                </a>
+                <div class="footer-links">
+                    <div>
+                        <span class="label">Pages</span>
+                        <a href="/about">About</a>
+                        <a href="/teams/">Teams</a>
+                        <a href="/activities">Activities</a>
+                        <a href="/projects/">Projects</a>
+                    </div>
+                    <div>
+                        <span class="label">Contact</span>
+                        <a id="icon-insta" href="#" target="_blank" rel="noopener">Instagram</a>
+                        <a id="icon-github" href="#" target="_blank" rel="noopener">GitHub</a>
+                        <a class="dynamic-apply-link" href="#" target="_blank" rel="noopener">Apply</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© Yonsei Sports Analytics Lab</span>
+            </div>
+        </div>
+    </footer>
 
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <script>
-    fetch('../links.json')
-        .then(response => response.json())
-        .then(data => {
-            const applyButtons = document.querySelectorAll('.dynamic-apply-link');
-            applyButtons.forEach(button => {
-                button.href = data.applyForm;
-            });
-            document.getElementById('icon-insta').href = data.instagram;
-        })
-        .catch(error => console.error('링크 데이터를 불러오는데 실패했습니다:', error));
-    </script>
+    <script src="/JS/site.js"></script>
 </body>
 </html>

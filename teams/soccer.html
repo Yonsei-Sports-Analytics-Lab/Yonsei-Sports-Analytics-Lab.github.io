@@ -1,110 +1,174 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 <head>
     <meta charset="UTF-8" />
-    <title>Yonsei Sports Analytics Lab</title>
-    
-    <!-- bootstrap -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-    <!-- CSS 파일 -->
-    <link rel="stylesheet" href="../CSS/index.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>축구팀 · YSAL</title>
+    <meta name="description" content="연세대학교 최초의 스포츠 통계 분석 학회, Yonsei Sports Analytics Lab(YSAL)" />
+    <meta name="theme-color" content="#050507" />
+    <link rel="icon" href="/images/YSAL_logo_1.png" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/CSS/home.css">
 </head>
+
 <body>
-    <nav class="navbar navbar-expand-lg navbar-light" style="background-color: #e3f2fd">
-        <img src="../images/YSAL_logo_1.png" class="ysal_logo" alt="ysal_logo">
-        <a class="navbar-logo" href="../">Yonsei Sports Analytics Lab</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav mr-auto d-flex flex-row w-100 justify-content-around">
-            <!-- navbar items -->
-                <li class="nav-item">
-                    <a class="nav-about" href="/about">ABOUT<span class="sr-only">(current)</span></a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-teams" href="/teams">TEAMS</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-members" href="/activities">ACTIVITIES</a>
-                </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-projects dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        PROJECTS
-                    </a>
-                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <a class="dropdown-item" href="/projects/2026_2">2026-2</a>
-                        <a class="dropdown-item" href="/projects/2026_1">2026-1</a>
-                        <a class="dropdown-item" href="/projects/2025_2">2025-2</a>
-                        <a class="dropdown-item" href="/projects/2025_1">2025-1</a>
-                        <a class="dropdown-item" href="/projects/2024_2">2024-2</a>
-                        <a class="dropdown-item" href="/projects/2024_1">2024-1</a>
-                        <a class="dropdown-item" href="/projects/2023_1">2023-1</a>
-                    </div>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-apply dynamic-apply-link" href="#" target="_blank">APPLY</a>
-                </li>
-                
-            <!-- <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                Dropdown
-                </a>
-                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                <a class="dropdown-item" href="#">About</a>
-                <a class="dropdown-item" href="#">Another action</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Something else here</a>
-                </div>
-            </li> -->
-            <!-- <li class="nav-item">
-                <a class="nav-link disabled" href="#">Disabled</a>
-            </li> -->
-            </ul>
+    <header class="header solid" id="header">
+        <a class="brand" href="/" aria-label="YSAL 홈">
+            <img src="/images/YSAL_logo_1.png" alt="">
+            <span class="brand-text"><b>YSAL</b><span>Yonsei Sports Analytics Lab</span></span>
+        </a>
+        <nav class="pillnav" aria-label="주 메뉴">
+            <a href="/about">About</a>
+            <a href="/teams/" class="active" aria-current="page">Teams</a>
+            <a href="/activities">Activities</a>
+            <a href="/projects/">Projects</a>
+            <a href="/#recruit">Recruit</a>
+        </nav>
+        <div class="header-cta">
+            <a class="btn btn-gold dynamic-apply-link" href="#" target="_blank" rel="noopener">지원하기</a>
+            <button class="burger" id="burger" aria-label="메뉴" aria-expanded="false"><span></span></button>
         </div>
-    </nav>
+    </header>
 
-    <section class="team-intro-section">
-        <div class="team-intro-container">
-            
-            <div class="intro-image">
-                <img src="../images/soccer_intro.png" alt="YSAL Baseball Team">
+    <main>
+        <section class="subhero">
+        <img class="subhero-img" src="/images/soccer_intro.png" alt="">
+            <div class="wrap">
+                <p class="label crumb"><a href="/">Home</a><span>/</span><a href="/teams/">Teams</a><span>/</span><span class="star">✦</span> Soccer</p>
+                <h1>SOCCER<span class="sparkle">✦✦</span></h1>
+                <p class="lede">YSAL 축구팀 — 경기 흐름과 전술 구조를 데이터로</p>
             </div>
-
-            <div class="intro-text">
-                <h1>SOCCER</h1>
-                <h2>YSAL Soccer Team</h2>
-                
-                <p>
-                    저희 축구팀은 시립대 CIDA 랩실과의 협업을 통해 실전 환경에 적용 가능한 데이터 기반 축구 분석 프로젝트를 진행하고 있습니다.
-                    랩실과의 긴밀한 소통을 바탕으로 현장에서 실제로 제기되는 분석 문제를 발굴하고, 이를 해결하기 위한 방법론을 함께 설계하며 연구를 이어가고 있습니다.
-                </p>
-                
-                <p>단순한 경기 결과 예측이나 개인 기록 집계에 그치지 않고, 경기 흐름, 전술 구조, 선수 조합, 포지션별 역할 부담 등 다층적인 요소를 복합적으로 분석하여 실제 구단 의사결정에 활용될 수 있는 전략 인사이트 도출을 최종 목표로 삼고 있습니다.</p>
-                
-                <p>이를 위해 머신러닝 기반 예측 모델링, 이벤트 데이터 분석, 공간 데이터 모델링, 선수 클러스터링 및 유형화 등 다양한 기술적 접근 방식을 결합하고 있으며, YSAL을 통해 축적한 분석 역량을 축구 현장의 실질적인 문제 해결에 적극적으로 적용해 나가고자 합니다.</p>
-
+        </section>
+        <section class="sub-section">
+            <div class="wrap team-detail">
+                <dl class="team-aside reveal">
+                    <div><dt>Team</dt><dd>축구팀<small>YSAL Soccer Team</small></dd></div>
+                    <div><dt>Partner</dt><dd>서울시립대학교 CIDA LAB</dd></div>
+                    <div><dt>Projects</dt><dd>19개<small>2023 – 2026</small></dd></div>
+                    <div><dt>Focus</dt><dd><small style="margin:0">이벤트 데이터 · 공간 모델링 · 선수 클러스터링</small></dd></div>
+                </dl>
+                <div class="team-body reveal">
+                        <p>저희 축구팀은 시립대 CIDA 랩실과의 협업을 통해 실전 환경에 적용 가능한 데이터 기반 축구 분석 프로젝트를 진행하고 있습니다.</p>
+                        <p>랩실과의 긴밀한 소통을 바탕으로 현장에서 실제로 제기되는 분석 문제를 발굴하고, 이를 해결하기 위한 방법론을 함께 설계하며 연구를 이어가고 있습니다.</p>
+                        <p>단순한 경기 결과 예측이나 개인 기록 집계에 그치지 않고, 경기 흐름, 전술 구조, 선수 조합, 포지션별 역할 부담 등 다층적인 요소를 복합적으로 분석하여 실제 구단 의사결정에 활용될 수 있는 전략 인사이트 도출을 최종 목표로 삼고 있습니다.</p>
+                        <p>이를 위해 머신러닝 기반 예측 모델링, 이벤트 데이터 분석, 공간 데이터 모델링, 선수 클러스터링 및 유형화 등 다양한 기술적 접근 방식을 결합하고 있으며, YSAL을 통해 축적한 분석 역량을 축구 현장의 실질적인 문제 해결에 적극적으로 적용해 나가고자 합니다.</p>
+                </div>
             </div>
-            
+        </section>
+        <section class="sub-section">
+            <div class="wrap">
+                <div class="sec-head" style="margin-bottom:8px">
+                    <div><p class="label"><span class="star">✦</span> Projects</p><h2>축구팀 프로젝트</h2></div>
+                    <a class="more" href="/projects/?sport=soccer">전체 19개 보기 →</a>
+                </div>
+                <a class="arc-item" href="https://drive.google.com/file/d/1M245vFGH8M3vBSwhPLo-JgZFi7Zjtonh/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_2" data-sport="soccer" data-text="처음 만나는 상대, 데이터로 준비하는 움직임 - 뒤셀도르프 상대 5경기로 찾는 바이에른 뮌헨의 빌드업 오프더볼 움직임 권남현, 김진하, 이승후, 박수민, 박재휘, 윤천주, 장인호, 추덕인 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/9th_2nd_soccer_1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2026-2 · 2nd</span></div>
+                        <h3>처음 만나는 상대, 데이터로 준비하는 움직임 - 뒤셀도르프 상대 5경기로 찾는 바이에른 뮌헨의 빌드업 오프더볼 움직임</h3>
+                        <p class="members">권남현, 김진하, 이승후, 박수민, 박재휘, 윤천주, 장인호, 추덕인</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1YlcCWBVdj5y8YlBJ5k7gmlLd5QCyEUFQ/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="soccer" data-text="극장골 직전, 무엇이 달라지는가? - 경기 막판 공격/수비 지표 변화와 실점의 관련성 권남현, 김진하, 박재휘, 장인호 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/9th_1st_soccer_1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2026-2 · 1st</span></div>
+                        <h3>극장골 직전, 무엇이 달라지는가? - 경기 막판 공격/수비 지표 변화와 실점의 관련성</h3>
+                        <p class="members">권남현, 김진하, 박재휘, 장인호</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1uwog2l4MhDaJ4ocCfgZkMCUR3ytTSU1P/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="soccer" data-text="딥러닝 모델을 활용한 페널티킥 방향 예측 이승후, 윤천주, 추덕인, 박수민 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/9th_1st_soccer_2.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2026-2 · 1st</span></div>
+                        <h3>딥러닝 모델을 활용한 페널티킥 방향 예측</h3>
+                        <p class="members">이승후, 윤천주, 추덕인, 박수민</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1_XLqnGUYEvpmtGj5P3lOYXYe1F70qL9l/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="soccer" data-text="페이즈별 포메이션 추천 시스템 권남현, 김진하, 백예주, 이민재, 이한서 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/8th_formation.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2026-1 · 2nd</span></div>
+                        <h3>페이즈별 포메이션 추천 시스템</h3>
+                        <p class="members">권남현, 김진하, 백예주, 이민재, 이한서</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1_odVCW2NQR0mcXZ43kUqWR7hC0WA637r/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="soccer" data-text="선수 클러스터링 기반 팀 스타일 비교 및 이적 추천 시스템 권남현, 김진하, 백예주, 이민재, 이한서 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/8th_transfer_recommendation.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2026-1 · 1st</span></div>
+                        <h3>선수 클러스터링 기반 팀 스타일 비교 및 이적 추천 시스템</h3>
+                        <p class="members">권남현, 김진하, 백예주, 이민재, 이한서</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1BNE3ZGoUa197LjRaWBYJyaR2eZ2SHnrx/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_2" data-sport="soccer" data-text="euro 2020 수비 패턴 군집화 및 효율성 분석 박성민, 백예주, 박종화, 이민재, 이승후, 전유진 축구 soccer">
+                    <div class="arc-thumb"><img src="/images/projects/7th_Clustering_Defending_Styles.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">2025-2 · 2nd</span></div>
+                        <h3>EURO 2020 수비 패턴 군집화 및 효율성 분석</h3>
+                        <p class="members">박성민, 백예주, 박종화, 이민재, 이승후, 전유진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <p class="label" style="margin-top:70px">Other teams</p>
+                <nav class="team-nav"><a href="/teams/soccer" class="on"><span class="label">01 · Soccer</span><b>축구</b></a>
+<a href="/teams/basketball"><span class="label">02 · Basketball</span><b>농구</b></a>
+<a href="/teams/baseball"><span class="label">03 · Baseball</span><b>야구</b></a>
+<a href="/teams/esports"><span class="label">04 · Esports</span><b>이스포츠</b></a></nav>
+            </div>
+        </section>
+    </main>
+
+    <section class="cta-band" style="border-top:1px solid var(--line)">
+        <div class="wrap">
+            <h2>함께 경기를 읽을<br><span>10기</span>를 찾습니다.</h2>
+            <div class="hero-actions" style="margin-top:0">
+                <a class="btn btn-gold dynamic-apply-link" href="#" target="_blank" rel="noopener">지원하기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                <a class="btn btn-ghost" href="/#recruit">모집 안내</a>
+            </div>
         </div>
     </section>
 
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <script>
-    fetch('../links.json')
-        .then(response => response.json())
-        .then(data => {
-            const applyButtons = document.querySelectorAll('.dynamic-apply-link');
-            applyButtons.forEach(button => {
-                button.href = data.applyForm;
-            });
-            document.getElementById('icon-insta').href = data.instagram;
-        })
-        .catch(error => console.error('링크 데이터를 불러오는데 실패했습니다:', error));
-    </script>
-    
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer-top">
+                <a class="brand" href="/">
+                    <img src="/images/YSAL_logo_1.png" alt="">
+                    <span class="brand-text"><b>YSAL</b><span>Yonsei Sports Analytics Lab</span></span>
+                </a>
+                <div class="footer-links">
+                    <div>
+                        <span class="label">Pages</span>
+                        <a href="/about">About</a>
+                        <a href="/teams/">Teams</a>
+                        <a href="/activities">Activities</a>
+                        <a href="/projects/">Projects</a>
+                    </div>
+                    <div>
+                        <span class="label">Contact</span>
+                        <a id="icon-insta" href="#" target="_blank" rel="noopener">Instagram</a>
+                        <a id="icon-github" href="#" target="_blank" rel="noopener">GitHub</a>
+                        <a class="dynamic-apply-link" href="#" target="_blank" rel="noopener">Apply</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© Yonsei Sports Analytics Lab</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/JS/site.js"></script>
 </body>
 </html>

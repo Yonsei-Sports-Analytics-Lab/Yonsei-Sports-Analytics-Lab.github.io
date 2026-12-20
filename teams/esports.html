@@ -1,111 +1,173 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 <head>
     <meta charset="UTF-8" />
-    <title>Yonsei Sports Analytics Lab</title>
-    
-    <!-- bootstrap -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
-    <!-- CSS 파일 -->
-    <link rel="stylesheet" href="../CSS/index.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>이스포츠팀 · YSAL</title>
+    <meta name="description" content="연세대학교 최초의 스포츠 통계 분석 학회, Yonsei Sports Analytics Lab(YSAL)" />
+    <meta name="theme-color" content="#050507" />
+    <link rel="icon" href="/images/YSAL_logo_1.png" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/CSS/home.css">
 </head>
+
 <body>
-    <nav class="navbar navbar-expand-lg navbar-light" style="background-color: #e3f2fd">
-        <img src="../images/YSAL_logo_1.png" class="ysal_logo" alt="ysal_logo">
-        <a class="navbar-logo" href="../">Yonsei Sports Analytics Lab</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav mr-auto d-flex flex-row w-100 justify-content-around">
-            <!-- navbar items -->
-                <li class="nav-item">
-                    <a class="nav-about" href="/about">ABOUT<span class="sr-only">(current)</span></a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-teams" href="/teams">TEAMS</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-members" href="/activities">ACTIVITIES</a>
-                </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-projects dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        PROJECTS
-                    </a>
-                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <a class="dropdown-item" href="/projects/2026_2">2026-2</a>
-                        <a class="dropdown-item" href="/projects/2026_1">2026-1</a>
-                        <a class="dropdown-item" href="/projects/2025_2">2025-2</a>
-                        <a class="dropdown-item" href="/projects/2025_1">2025-1</a>
-                        <a class="dropdown-item" href="/projects/2024_2">2024-2</a>
-                        <a class="dropdown-item" href="/projects/2024_1">2024-1</a>
-                        <a class="dropdown-item" href="/projects/2023_1">2023-1</a>
-                    </div>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-apply dynamic-apply-link" href="#" target="_blank">APPLY</a>
-                </li>
-                
-            <!-- <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                Dropdown
-                </a>
-                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                <a class="dropdown-item" href="#">About</a>
-                <a class="dropdown-item" href="#">Another action</a>
-                <div class="dropdown-divider"></div>
-                <a class="dropdown-item" href="#">Something else here</a>
-                </div>
-            </li> -->
-            <!-- <li class="nav-item">
-                <a class="nav-link disabled" href="#">Disabled</a>
-            </li> -->
-            </ul>
+    <header class="header solid" id="header">
+        <a class="brand" href="/" aria-label="YSAL 홈">
+            <img src="/images/YSAL_logo_1.png" alt="">
+            <span class="brand-text"><b>YSAL</b><span>Yonsei Sports Analytics Lab</span></span>
+        </a>
+        <nav class="pillnav" aria-label="주 메뉴">
+            <a href="/about">About</a>
+            <a href="/teams/" class="active" aria-current="page">Teams</a>
+            <a href="/activities">Activities</a>
+            <a href="/projects/">Projects</a>
+            <a href="/#recruit">Recruit</a>
+        </nav>
+        <div class="header-cta">
+            <a class="btn btn-gold dynamic-apply-link" href="#" target="_blank" rel="noopener">지원하기</a>
+            <button class="burger" id="burger" aria-label="메뉴" aria-expanded="false"><span></span></button>
         </div>
-    </nav>
+    </header>
 
-    <section class="team-intro-section">
-        <div class="team-intro-container">
-            
-            <div class="intro-image">
-                <img src="../images/esports_intro.jpg" alt="YSAL Baseball Team">
+    <main>
+        <section class="subhero">
+        <img class="subhero-img" src="/images/esports_intro.jpg" alt="">
+            <div class="wrap">
+                <p class="label crumb"><a href="/">Home</a><span>/</span><a href="/teams/">Teams</a><span>/</span><span class="star">✦</span> Esports</p>
+                <h1>ESPORTS<span class="sparkle">✦✦</span></h1>
+                <p class="lede">YSAL 이스포츠팀 — 게임을 스포츠로 분석합니다</p>
             </div>
-
-            <div class="intro-text">
-                <h1>E-SPORTS</h1>
-                <h2>YSAL E-Sports Team</h2>
-                
-                <p>E-Sports 팀은 단순히 여가활동으로서의 게임이 아닌 스포츠로서 게임의 가치에 주목하여 데이터 분석을 진행하는 팀입니다.</p>
-                
-                <p>
-                    이스포츠라는 종목 자체의 역사가 짧기 때문에 비교적 선행 연구가 적고, 영리 기업에서 운영한다는 점 때문에 데이터 처리의 측면에서 어려움이 있습니다. 
-                    하지만 스포츠에서 데이터의 중요성이 지속적으로 커지는 만큼 이스포츠에서의 데이터 분석과 활용의 가능성은 다른 그 어떤 스포츠보다 무궁무진하다고 생각합니다.
-                    오히려 일반인들의 게임 데이터에 쉽게 접근할 수 있다는 점은 장점으로 작용하기도 합니다.
-                </p>
-                
-                <p>기존에는 주로 리그 오브 레전드(LOL) 위주로 프로젝트를 진행했습니다. 향후 구단/기업 등과의 협업 컨택 및 다른 게임들에 대한 데이터 분석도 진행하는 것을 고려하고 있습니다.</p>
-
+        </section>
+        <section class="sub-section">
+            <div class="wrap team-detail">
+                <dl class="team-aside reveal">
+                    <div><dt>Team</dt><dd>이스포츠팀<small>YSAL Esports Team</small></dd></div>
+                    <div><dt>Partner</dt><dd>농심 이스포츠 아카데미</dd></div>
+                    <div><dt>Projects</dt><dd>13개<small>2023 – 2026</small></dd></div>
+                    <div><dt>Focus</dt><dd><small style="margin:0">리그 오브 레전드 · 운영 지표 · 성과지표 개발</small></dd></div>
+                </dl>
+                <div class="team-body reveal">
+                        <p>이스포츠팀은 단순히 여가활동으로서의 게임이 아닌 스포츠로서 게임의 가치에 주목하여 데이터 분석을 진행하는 팀입니다.</p>
+                        <p>이스포츠라는 종목 자체의 역사가 짧기 때문에 비교적 선행 연구가 적고, 영리 기업에서 운영한다는 점 때문에 데이터 처리의 측면에서 어려움이 있습니다. 하지만 스포츠에서 데이터의 중요성이 지속적으로 커지는 만큼 이스포츠에서의 데이터 분석과 활용의 가능성은 다른 그 어떤 스포츠보다 무궁무진하다고 생각합니다. 오히려 일반인들의 게임 데이터에 쉽게 접근할 수 있다는 점은 장점으로 작용하기도 합니다.</p>
+                        <p>기존에는 주로 리그 오브 레전드(LOL) 위주로 프로젝트를 진행했습니다. 향후 구단/기업 등과의 협업 컨택 및 다른 게임들에 대한 데이터 분석도 진행하는 것을 고려하고 있습니다.</p>
+                </div>
             </div>
-            
+        </section>
+        <section class="sub-section">
+            <div class="wrap">
+                <div class="sec-head" style="margin-bottom:8px">
+                    <div><p class="label"><span class="star">✦</span> Projects</p><h2>이스포츠팀 프로젝트</h2></div>
+                    <a class="more" href="/projects/?sport=esports">전체 13개 보기 →</a>
+                </div>
+                <a class="arc-item" href="https://drive.google.com/file/d/1zNLThfZ0tex4eGgaRrStUTGgQp-hOwXS/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="esports" data-text="ysal x 농심 이스포츠 아카데미 - 미니언 웨이브, 인접도 기반 운영 분석 백준승, 홍의권, 강다연, 엄찬용, 이정현, 심승원 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/9th_2nd_esports_1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2026-2 · 2nd</span></div>
+                        <h3>YSAL X 농심 이스포츠 아카데미 - 미니언 웨이브, 인접도 기반 운영 분석</h3>
+                        <p class="members">백준승, 홍의권, 강다연, 엄찬용, 이정현, 심승원</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1QAn9DjabdimAtizHJ1CIE7rcyi0sg91i/view?usp=drive_link" target="_blank" rel="noopener" data-sem="2026_2" data-sport="esports" data-text="ysal x 농심 이스포츠 아카데미 - 미니맵 트래킹 및 포지션 간 인접도 분석을 통한 nsa 전술 분석 백준승, 강다연, 심승원, 엄찬용, 이정현, 홍의권 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/9th_1st_esports_1.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2026-2 · 1st</span></div>
+                        <h3>YSAL X 농심 이스포츠 아카데미 - 미니맵 트래킹 및 포지션 간 인접도 분석을 통한 NSA 전술 분석</h3>
+                        <p class="members">백준승, 강다연, 심승원, 엄찬용, 이정현, 홍의권</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1TOTW3Cbc4_j1mugxkyM23LQBLQNY_z0F/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="esports" data-text="lol 프로 경기 데이터 기반 신규 성과지표 개발 박진우, 백준승, 유예진, 이건희, 이정현 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/8th_lol_indexing.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2026-1 · 2nd</span></div>
+                        <h3>LOL 프로 경기 데이터 기반 신규 성과지표 개발</h3>
+                        <p class="members">박진우, 백준승, 유예진, 이건희, 이정현</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1wJDXvDO35HIU5I7wgKyHg4Byh3jAXSL5/view?usp=sharing" target="_blank" rel="noopener" data-sem="2026_1" data-sport="esports" data-text="lol 프로 선수의 해외 리그 이적 시 지표 예측 모델 개발 박진우, 백준승, 유예진, 이건희, 이정현 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/8th_lol_transfer.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2026-1 · 1st</span></div>
+                        <h3>LOL 프로 선수의 해외 리그 이적 시 지표 예측 모델 개발</h3>
+                        <p class="members">박진우, 백준승, 유예진, 이건희, 이정현</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/1HlBZUIZnAQeyKMt9zGH76RFlFee1Ryww/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_2" data-sport="esports" data-text="배틀그라운드 승리 기여 요인 분석 및 실시간 승률 예측 모델 개발 김정민, 손예인, 박진우, 유예진 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/7th_PUBG_model.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2025-2 · 2nd</span></div>
+                        <h3>배틀그라운드 승리 기여 요인 분석 및 실시간 승률 예측 모델 개발</h3>
+                        <p class="members">김정민, 손예인, 박진우, 유예진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <a class="arc-item" href="https://drive.google.com/file/d/14UbqUEhM7Fw-dyaOUXWTSNFuQcMkxqFK/view?usp=sharing" target="_blank" rel="noopener" data-sem="2025_2" data-sport="esports" data-text="lol 드래프트 추천 모델: 솔랭 데이터 기반 김정민, 손예인, 박진우, 유예진 이스포츠 esports">
+                    <div class="arc-thumb"><img src="/images/projects/7th_draft_recommendation.png" alt="" loading="lazy"></div>
+                    <div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">2025-2 · 1st</span></div>
+                        <h3>LoL 드래프트 추천 모델: 솔랭 데이터 기반</h3>
+                        <p class="members">김정민, 손예인, 박진우, 유예진</p>
+                    </div>
+                    <span class="go">보고서 보기 ↗</span>
+                </a>
+                <p class="label" style="margin-top:70px">Other teams</p>
+                <nav class="team-nav"><a href="/teams/soccer"><span class="label">01 · Soccer</span><b>축구</b></a>
+<a href="/teams/basketball"><span class="label">02 · Basketball</span><b>농구</b></a>
+<a href="/teams/baseball"><span class="label">03 · Baseball</span><b>야구</b></a>
+<a href="/teams/esports" class="on"><span class="label">04 · Esports</span><b>이스포츠</b></a></nav>
+            </div>
+        </section>
+    </main>
+
+    <section class="cta-band" style="border-top:1px solid var(--line)">
+        <div class="wrap">
+            <h2>함께 경기를 읽을<br><span>10기</span>를 찾습니다.</h2>
+            <div class="hero-actions" style="margin-top:0">
+                <a class="btn btn-gold dynamic-apply-link" href="#" target="_blank" rel="noopener">지원하기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                <a class="btn btn-ghost" href="/#recruit">모집 안내</a>
+            </div>
         </div>
     </section>
 
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <script>
-    fetch('../links.json')
-        .then(response => response.json())
-        .then(data => {
-            const applyButtons = document.querySelectorAll('.dynamic-apply-link');
-            applyButtons.forEach(button => {
-                button.href = data.applyForm;
-            });
-            document.getElementById('icon-insta').href = data.instagram;
-        })
-        .catch(error => console.error('링크 데이터를 불러오는데 실패했습니다:', error));
-    </script>
-    
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer-top">
+                <a class="brand" href="/">
+                    <img src="/images/YSAL_logo_1.png" alt="">
+                    <span class="brand-text"><b>YSAL</b><span>Yonsei Sports Analytics Lab</span></span>
+                </a>
+                <div class="footer-links">
+                    <div>
+                        <span class="label">Pages</span>
+                        <a href="/about">About</a>
+                        <a href="/teams/">Teams</a>
+                        <a href="/activities">Activities</a>
+                        <a href="/projects/">Projects</a>
+                    </div>
+                    <div>
+                        <span class="label">Contact</span>
+                        <a id="icon-insta" href="#" target="_blank" rel="noopener">Instagram</a>
+                        <a id="icon-github" href="#" target="_blank" rel="noopener">GitHub</a>
+                        <a class="dynamic-apply-link" href="#" target="_blank" rel="noopener">Apply</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© Yonsei Sports Analytics Lab</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/JS/site.js"></script>
 </body>
 </html>

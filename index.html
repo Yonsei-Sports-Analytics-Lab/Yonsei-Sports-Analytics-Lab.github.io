@@ -13,7 +13,7 @@
     <link rel="icon" href="images/YSAL_logo_1.png" />
 
     <!-- fonts -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -47,7 +47,7 @@
         <canvas id="dots" aria-hidden="true"></canvas>
         <img class="hero-stadium" src="images/hero_stadium.jpg" alt="">
         <div class="hero-inner">
-            <a class="status" href="#recruit"><i></i>10TH RECRUITING · ~ 12.27</a>
+            <a class="status" href="#recruit"><i></i>10기 모집 중 · ~12.27</a>
             <!-- 모집 기간: RE:CRUITING / 마감 후: SPORTS IN DATA. (아래 스크립트가 자동 전환) -->
             <h1 class="hero-title" id="heroRecruit" aria-label="YSAL RE:CRUITING">
                 <span class="line">YSAL<span class="bar"></span></span>
@@ -65,15 +65,9 @@
                     10기 지원하기
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
                 </a>
-                <a class="btn btn-ghost" href="#about">학회 둘러보기</a>
+                <a class="btn btn-ghost" href="/projects/">프로젝트 보기</a>
             </div>
         </div>
-        <button class="hero-pause" id="pauseBtn" aria-label="배경 애니메이션 일시정지">
-            <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><rect x="1.5" y="1" width="3" height="10"/><rect x="7.5" y="1" width="3" height="10"/></svg>
-        </button>
-        <a class="hero-scroll" href="#about" aria-label="학회 소개로 이동">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
-        </a>
     </section>
 
     <!-- ===================== ABOUT ===================== -->
@@ -82,18 +76,49 @@
             <div class="about-grid">
                 <p class="label"><span class="star">✦</span> About</p>
                 <div>
-                    <p class="statement" id="statement">통계로 경기를 읽고, 데이터로 질문에 답하는 연세대학교 최초의 스포츠 통계 분석 학회, <span class="gold">YSAL.</span></p>
+                    <p class="statement" id="statement">통계로 경기를 읽고, 데이터에서 인사이트를 찾는 연세대학교 최초의 스포츠 통계 분석 학회, <span class="gold">YSAL.</span></p>
                     <p class="about-body reveal">
                         Yonsei Sports Analytics Lab(YSAL)은 통계적 이론과 방법에 기반하여 다양한 스포츠를 더 과학적으로 분석하는 프로젝트를 진행합니다.
-                        축구, 농구, 야구, e-sports 네 개의 팀으로 구성되어 있으며, 스포츠 구단 및 기업과의 협업을 적극적으로 이어가고 있습니다.
+                        축구, 농구, 야구, 이스포츠 네 개의 팀으로 구성되어 있으며, 스포츠 구단 및 기업과의 협업을 적극적으로 이어가고 있습니다.
                     </p>
                 </div>
             </div>
-            <div class="stats reveal">
-                <div class="stat"><b>2022</b><span class="label">Since</span></div>
-                <div class="stat"><b>10기</b><span class="label">Now recruiting</span></div>
-                <div class="stat"><b>4</b><span class="label">Teams</span></div>
-                <div class="stat"><b>67+</b><span class="label">Projects</span></div>
+            <div class="statchart" id="statchart">
+                <div class="sc-total">
+                    <p class="sc-num"><span class="count" data-to="67">0</span><em>+</em></p>
+                    <p class="label">Projects · 2023 – 2026</p>
+                    <ul class="sc-facts">
+                        <li><b class="count" data-to="2022" data-from="2000">2000</b><span>Since</span></li>
+                        <li><b><span class="count" data-to="4">0</span></b><span>Teams</span></li>
+                        <li><b><span class="count" data-to="10">0</span>기</b><span>Recruiting</span></li>
+                    </ul>
+                </div>
+                <div class="sc-chart">
+                    <p class="label sc-cap">학기별 프로젝트 수</p>
+                    <div class="sc-bars">
+                    <a class="sc-bar" href="/projects/2023_1" style="--v:10" aria-label="23-1 프로젝트 10개">
+                        <span class="sc-v count" data-to="10">0</span><span class="sc-col"><i></i></span><span class="sc-t">23-1</span>
+                    </a>
+                    <a class="sc-bar" href="/projects/2024_1" style="--v:11" aria-label="24-1 프로젝트 11개">
+                        <span class="sc-v count" data-to="11">0</span><span class="sc-col"><i></i></span><span class="sc-t">24-1</span>
+                    </a>
+                    <a class="sc-bar" href="/projects/2024_2" style="--v:10" aria-label="24-2 프로젝트 10개">
+                        <span class="sc-v count" data-to="10">0</span><span class="sc-col"><i></i></span><span class="sc-t">24-2</span>
+                    </a>
+                    <a class="sc-bar" href="/projects/2025_1" style="--v:11" aria-label="25-1 프로젝트 11개">
+                        <span class="sc-v count" data-to="11">0</span><span class="sc-col"><i></i></span><span class="sc-t">25-1</span>
+                    </a>
+                    <a class="sc-bar" href="/projects/2025_2" style="--v:7" aria-label="25-2 프로젝트 7개">
+                        <span class="sc-v count" data-to="7">0</span><span class="sc-col"><i></i></span><span class="sc-t">25-2</span>
+                    </a>
+                    <a class="sc-bar" href="/projects/2026_1" style="--v:9" aria-label="26-1 프로젝트 9개">
+                        <span class="sc-v count" data-to="9">0</span><span class="sc-col"><i></i></span><span class="sc-t">26-1</span>
+                    </a>
+                    <a class="sc-bar latest" href="/projects/2026_2" style="--v:9" aria-label="26-2 프로젝트 9개">
+                        <span class="sc-v count" data-to="9">0</span><span class="sc-col"><i></i></span><span class="sc-t">26-2</span>
+                    </a>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -106,7 +131,7 @@
                     <p class="label"><span class="star">✦</span> Teams</p>
                     <h2>네 개의 종목, 하나의 방법론</h2>
                 </div>
-                <a class="more" href="/teams">ALL TEAMS →</a>
+                <a class="more" href="/teams">전체 팀 보기 →</a>
             </div>
             <div class="teams">
                 <a class="team reveal" href="/teams/soccer">
@@ -139,10 +164,10 @@
             <div class="sec-head">
                 <div>
                     <p class="label"><span class="star">✦</span> Programs</p>
-                    <h2>YSAL의 한 학기</h2>
+                    <h2>YSAL at a Glance</h2>
                     <p>기초 교육부터 구단 협업 프로젝트까지, 한 학기 동안 이렇게 활동합니다.</p>
                 </div>
-                <a class="more" href="/activities">ACTIVITIES →</a>
+                <a class="more" href="/activities">활동 더 보기 →</a>
             </div>
             <div class="programs">
                 <article class="program reveal">
@@ -154,7 +179,7 @@
                     <span class="label">02</span>
                     <h3>Team Session<em>구단 협업 프로젝트</em></h3>
                     <p>주요 프로 스포츠 구단과 함께 실제 과제를 분석하는 종목별 팀 프로젝트입니다.</p>
-                    <div class="chips"><span>서울 삼성 썬더스</span><span>두산 베어스</span></div>
+                    <div class="chips"><span>서울 삼성 썬더스</span><span>농심 이스포츠 아카데미</span></div>
                 </article>
                 <article class="program reveal">
                     <span class="label">03</span>
@@ -164,8 +189,8 @@
                 <article class="program reveal">
                     <span class="label">04</span>
                     <h3>소모임<em>Small Groups</em></h3>
-                    <p>관심사가 맞는 학회원끼리 자체 소모임을 열어 함께 공부하고 만듭니다.</p>
-                    <div class="chips"><span>데이터 시각화</span><span>프로그래밍</span></div>
+                    <p>분석 밖에서도 함께 뛰고, 겨루고, 응원하는 학회원 소모임입니다.</p>
+                    <div class="chips"><span>풋살</span><span>PC방 내전</span><span>스포츠 관람</span></div>
                 </article>
                 <article class="program reveal">
                     <span class="label">05</span>
@@ -207,37 +232,37 @@
                 <a class="proj reveal" data-cat="soccer" href="https://drive.google.com/file/d/1YlcCWBVdj5y8YlBJ5k7gmlLd5QCyEUFQ/view?usp=drive_link" target="_blank" rel="noopener">
                     <div class="proj-img"><img src="images/projects/9th_1st_soccer_1.png" alt="축구 프로젝트 슬라이드"></div>
                     <div class="proj-body">
-                        <div class="tagrow"><span class="tag">SOCCER</span><span class="label">9기</span></div>
+                        <div class="tagrow"><span class="tag">축구</span><span class="label">9기</span></div>
                         <h3>극장골 직전, 무엇이 달라지는가? - 경기 막판 공격/수비 지표 변화와 실점의 관련성</h3>
                         <p>경기 80분 이후 실점 직전의 공격·수비 지표 변화(xT, 자기 진영 볼 상실 후 속공, 수비 접근 거리 등)가 극장골 허용과 어떤 연관이 있는지 분석해 보았습니다.</p>
-                        <span class="go">READ REPORT ↗</span>
+                        <span class="go">보고서 보기 ↗</span>
                     </div>
                 </a>
                 <a class="proj reveal" data-cat="baseball" href="https://drive.google.com/file/d/1oFxjQZ_PeCTcOdxAi1g4T9LhxMDaAyR4/view?usp=drive_link" target="_blank" rel="noopener">
                     <div class="proj-img"><img src="images/projects/9th_2nd_baseball_2.png" alt="야구 프로젝트 슬라이드"></div>
                     <div class="proj-body">
-                        <div class="tagrow"><span class="tag">BASEBALL</span><span class="label">9기</span></div>
+                        <div class="tagrow"><span class="tag">야구</span><span class="label">9기</span></div>
                         <h3>내야판 Jump - 유격수 땅볼 수비 지표</h3>
                         <p>공개 중계 영상을 통해 내야수(유격수)의 움직임과 땅볼 수비 지표를 측정·평가하는 영상 보강 및 기본판 검증 모델을 구축했습니다.</p>
-                        <span class="go">READ REPORT ↗</span>
+                        <span class="go">보고서 보기 ↗</span>
                     </div>
                 </a>
                 <a class="proj reveal" data-cat="basketball" href="https://drive.google.com/file/d/1fPKBhgPULFCS0T2e-8xMBzWdnM5SJefh/view?usp=sharing" target="_blank" rel="noopener">
                     <div class="proj-img"><img src="images/projects/8th_samsung_defending.png" alt="농구 프로젝트 슬라이드"></div>
                     <div class="proj-body">
-                        <div class="tagrow"><span class="tag">BASKETBALL</span><span class="label">8기</span></div>
+                        <div class="tagrow"><span class="tag">농구</span><span class="label">8기</span></div>
                         <h3>서울 삼성 썬더스 수비 분석</h3>
                         <p>서울 삼성 썬더스의 25-26시즌 54경기 PBP 데이터를 기반으로 수비 분석을 진행하였습니다.</p>
-                        <span class="go">READ REPORT ↗</span>
+                        <span class="go">보고서 보기 ↗</span>
                     </div>
                 </a>
                 <a class="proj reveal" data-cat="esports" href="https://drive.google.com/file/d/1zNLThfZ0tex4eGgaRrStUTGgQp-hOwXS/view?usp=drive_link" target="_blank" rel="noopener">
                     <div class="proj-img"><img src="images/projects/9th_2nd_esports_1.png" alt="이스포츠 프로젝트 슬라이드"></div>
                     <div class="proj-body">
-                        <div class="tagrow"><span class="tag">ESPORTS</span><span class="label">9기</span></div>
+                        <div class="tagrow"><span class="tag">이스포츠</span><span class="label">9기</span></div>
                         <h3>YSAL X 농심 이스포츠 아카데미 - 미니언 웨이브, 인접도 기반 운영 분석</h3>
                         <p>YSAL 이스포츠팀과 농심 이스포츠 아카데미가 협력하여 미니언 웨이브 및 정글 인접도 데이터를 바탕으로 라인전 주도권과 오브젝트 획득 간의 관계를 분석했습니다.</p>
-                        <span class="go">READ REPORT ↗</span>
+                        <span class="go">보고서 보기 ↗</span>
                     </div>
                 </a>
             </div>
@@ -252,15 +277,6 @@
                 <a href="/projects/2024_1">2024-1</a>
                 <a href="/projects/2023_1">2023-1</a>
             </div>
-        </div>
-    </section>
-
-    <!-- ===================== PARTNERS ===================== -->
-    <section class="partners" aria-label="협업 기관">
-        <p class="label">Collaborated with</p>
-        <div class="marquee" aria-hidden="true">
-            <span>서울 삼성 썬더스</span><span>두산 베어스</span><span>서울시립대학교 CIDA LAB</span><span>농심 이스포츠 아카데미</span>
-            <span>서울 삼성 썬더스</span><span>두산 베어스</span><span>서울시립대학교 CIDA LAB</span><span>농심 이스포츠 아카데미</span>
         </div>
     </section>
 
@@ -312,7 +328,7 @@
                         <a href="/about">About</a>
                         <a href="/teams">Teams</a>
                         <a href="/activities">Activities</a>
-                        <a href="/projects/2026_2">Projects</a>
+                        <a href="/projects/">Projects</a>
                     </div>
                     <div>
                         <span class="label">Contact</span>
@@ -323,8 +339,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <span>© YONSEI SPORTS ANALYTICS LAB</span>
-                <span>SEOUL · SINCE 2022</span>
+                <span>© Yonsei Sports Analytics Lab</span>
             </div>
         </div>
     </footer>
@@ -332,26 +347,43 @@
     <!-- ===================== RECRUIT POPUP ===================== -->
     <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="modal-box">
-            <div class="modal-head">
-                <div>
-                    <p class="label">YSAL · 지금 지원하기</p>
-                    <h3 id="modalTitle">YSAL 10기 리크루팅</h3>
-                </div>
+            <div class="modal-poster"><img src="images/recruit_10th.jpg" alt="YSAL 10기 리크루팅 포스터"></div>
+            <div class="modal-info">
                 <button class="modal-close" id="modalClose" aria-label="닫기">
                     <svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.8"><path d="M1 1l12 12M13 1 1 13"/></svg>
                 </button>
-            </div>
-            <div class="modal-body"><img src="images/recruit_10th.jpg" alt="YSAL 10기 리크루팅 포스터"></div>
-            <div class="modal-foot">
-                <label><input type="checkbox" id="hideToday"> 오늘 하루 보지 않기</label>
-                <a class="btn btn-gold dynamic-apply-link" href="#" target="_blank" rel="noopener">지원하기 ↗</a>
+                <p class="label">YSAL · 10th Recruitment</p>
+                <h3 id="modalTitle">10기 학회원을 <br>모집합니다</h3>
+                <p class="dday" id="dday">지원 마감 12.27 (일)</p>
+                <dl class="modal-facts">
+                    <div><dt>모집대상</dt><dd>본교 2학년 이상, <br>2학기 연속 활동 가능자</dd></div>
+                    <div><dt>지원종목</dt><dd>야구 · 축구 · 이스포츠 · 농구</dd></div>
+                    <div><dt>면접</dt><dd>12.29 – 12.30 대면</dd></div>
+                </dl>
+                <a class="btn btn-gold dynamic-apply-link" href="#" target="_blank" rel="noopener">지원서 작성하기 ↗</a>
+                <a class="modal-more" href="#recruit" id="modalMore">자세히 보기</a>
+                <label class="modal-hide"><input type="checkbox" id="hideToday"> 오늘 하루 보지 않기</label>
             </div>
         </div>
     </div>
 
+    <!-- ===================== RECRUIT BANNER (하단 띠) ===================== -->
+    <aside class="rbar" id="rbar" aria-label="10기 모집 안내" hidden>
+        <span class="rbar-live"><i></i>10기 모집 중</span>
+        <span class="rbar-dday" id="rbarDday">~12.27</span>
+        <span class="rbar-text">스포츠 데이터로 질문하고 답할 학회원을 찾습니다</span>
+        <button class="rbar-poster" id="rbarPoster">포스터</button>
+        <a class="rbar-apply dynamic-apply-link" href="#" target="_blank" rel="noopener">지원하기 ↗</a>
+        <button class="rbar-close" id="rbarClose" aria-label="오늘 하루 배너 닫기">
+            <svg width="12" height="12" viewBox="0 0 14 14" stroke="currentColor" stroke-width="2"><path d="M1 1l12 12M13 1 1 13"/></svg>
+        </button>
+    </aside>
+
     <script>
     /* ---------- 설정: 모집 마감 시각 (이후엔 팝업·배지 자동 숨김) ---------- */
     const RECRUIT_END = new Date('2026-12-28T00:00:00+09:00');
+    /* 모집 안내 방식: 'banner' = 하단 띠 배너, 'popup' = 접속 시 팝업, 'both' = 둘 다 */
+    const RECRUIT_UI = 'banner';
 
     /* ---------- links.json (지원폼/SNS 링크) ---------- */
     fetch('links.json')
@@ -389,6 +421,30 @@
         entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    /* ---------- 숫자 차트: 보이면 막대가 자라고 숫자가 올라감 ---------- */
+    (() => {
+        const box = document.getElementById('statchart');
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const counts = [...box.querySelectorAll('.count')];
+        const run = () => {
+            box.classList.add('in');
+            counts.forEach((el, i) => {
+                const to = +el.dataset.to, from = +(el.dataset.from || 0);
+                if (reduce) { el.textContent = to; return; }
+                const dur = 1500, delay = el.closest('.sc-bar') ? 150 + i * 60 : 0;
+                let t0 = null;
+                const step = t => {
+                    if (!t0) t0 = t + delay;
+                    const k = Math.max(0, Math.min(1, (t - t0) / dur));
+                    el.textContent = Math.round(from + (to - from) * (1 - Math.pow(1 - k, 3)));
+                    if (k < 1) requestAnimationFrame(step);
+                };
+                requestAnimationFrame(step);
+            });
+        };
+        new IntersectionObserver(([en], ob) => { if (en.isIntersecting) { run(); ob.disconnect(); } }, { threshold: 0.35 }).observe(box);
+    })();
 
     /* ---------- About 문장: 스크롤에 따라 단어가 켜짐 ---------- */
     const st = document.getElementById('statement');
@@ -435,13 +491,36 @@
         }
     };
     document.getElementById('modalClose').addEventListener('click', closeModal);
+    document.getElementById('modalMore').addEventListener('click', closeModal);
+    const dleft = Math.ceil((new Date('2026-12-27T00:00:00+09:00') - today) / 86400000);
+    if (dleft >= 0) document.getElementById('dday').textContent = (dleft === 0 ? 'D-DAY' : 'D-' + dleft) + ' · 지원 마감 12.27 (일)';
     modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
     document.getElementById('openPoster').addEventListener('click', openModal);
     document.getElementById('posterThumb').addEventListener('click', openModal);
     let hidden = false;
     try { hidden = localStorage.getItem('ysal-popup-hide') === new Date().toDateString(); } catch (e) {}
-    if (new Date() < RECRUIT_END && !hidden) setTimeout(openModal, 900);
+    const recruiting = new Date() < RECRUIT_END;
+    if (recruiting && !hidden && (RECRUIT_UI === 'popup' || RECRUIT_UI === 'both')) setTimeout(openModal, 900);
+
+    /* ---------- 하단 모집 배너 ---------- */
+    const rbar = document.getElementById('rbar');
+    let barHidden = false;
+    try { barHidden = localStorage.getItem('ysal-bar-hide') === new Date().toDateString(); } catch (e) {}
+    if (recruiting && !barHidden && (RECRUIT_UI === 'banner' || RECRUIT_UI === 'both')) {
+        if (dleft >= 0) document.getElementById('rbarDday').textContent = dleft === 0 ? 'D-DAY' : 'D-' + dleft;
+        rbar.hidden = false;
+        setTimeout(() => rbar.classList.add('show'), 700);
+        // Recruit 섹션이 보일 땐 배너를 잠시 숨김 (중복 방지)
+        new IntersectionObserver(([en]) => rbar.classList.toggle('tuck', en.isIntersecting), { threshold: 0.2 })
+            .observe(document.getElementById('recruit'));
+    }
+    document.getElementById('rbarPoster').addEventListener('click', openModal);
+    document.getElementById('rbarClose').addEventListener('click', () => {
+        rbar.classList.remove('show');
+        setTimeout(() => rbar.hidden = true, 400);
+        try { localStorage.setItem('ysal-bar-hide', new Date().toDateString()); } catch (e) {}
+    });
 
     /* ---------- HERO: 도트 매트릭스 경기장 ---------- */
     (() => {
@@ -497,15 +576,7 @@
         cv.parentElement.addEventListener('pointerleave', () => { mouse.tx = mouse.ty = -9999; });
         new IntersectionObserver(([en]) => visible = en.isIntersecting).observe(cv);
 
-        const btn = document.getElementById('pauseBtn');
-        const setIcon = () => {
-            btn.setAttribute('aria-label', running ? '배경 애니메이션 일시정지' : '배경 애니메이션 재생');
-            btn.innerHTML = running
-                ? '<svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><rect x="1.5" y="1" width="3" height="10"/><rect x="7.5" y="1" width="3" height="10"/></svg>'
-                : '<svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><path d="M2 1l9 5-9 5z"/></svg>';
-        };
-        btn.addEventListener('click', () => { running = !running; setIcon(); });
-        setIcon(); resize(); draw(); loop();
+        resize(); draw(); loop();
     })();
     </script>
 </body>
