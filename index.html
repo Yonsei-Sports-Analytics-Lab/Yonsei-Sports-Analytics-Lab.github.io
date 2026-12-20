@@ -10,12 +10,23 @@
     <title>YSAL · 연세대학교 스포츠 통계 분석 학회</title>
     <meta name="description" content="연세대학교 최초의 스포츠 통계 분석 학회, Yonsei Sports Analytics Lab(YSAL)" />
     <meta name="theme-color" content="#050507" />
+    <!-- SNS 공유 미리보기 (카카오톡 · 인스타 · 페이스북 등) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="YSAL · Yonsei Sports Analytics Lab" />
+    <meta property="og:title" content="YSAL 10기 리크루팅 · 연세대학교 스포츠 통계 분석 학회" />
+    <meta property="og:description" content="지원 마감 12.27(일) · 야구 / 축구 / 이스포츠 / 농구 · 연세대학교 최초의 스포츠 통계 분석 학회 YSAL" />
+    <meta property="og:url" content="https://yonsei-sports-analytics-lab.github.io/" />
+    <meta property="og:image" content="https://yonsei-sports-analytics-lab.github.io/images/og_recruit.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="images/YSAL_logo_1.png" />
 
     <!-- fonts -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <!-- CSS 파일 -->
-    <link rel="stylesheet" href="CSS/home.css?v=20261220g">
+    <link rel="stylesheet" href="CSS/home.css?v=20261220k">
 </head>
 
 <body>
@@ -43,6 +54,12 @@
     <section class="hero" id="top">
         <canvas id="dots" aria-hidden="true"></canvas>
         <img class="hero-stadium" src="images/hero_stadium.jpg" alt="">
+        <div class="hero-sil" aria-hidden="true">
+            <img class="s-baseball" src="images/sil_baseball.png" alt="">
+            <img class="s-soccer" src="images/sil_soccer.png" alt="">
+            <img class="s-basketball" src="images/sil_basketball.png" alt="">
+            <img class="s-esports" src="images/sil_esports.png" alt="">
+        </div>
         <div class="hero-inner">
             <a class="status" href="#recruit"><i></i>10기 모집 중 · ~12.27</a>
             <!-- 모집 기간: RE:CRUITING / 마감 후: SPORTS IN DATA. (아래 스크립트가 자동 전환) -->
@@ -75,7 +92,7 @@
                 <div>
                     <p class="statement" id="statement">통계로 경기를 읽고, 데이터에서 인사이트를 발견하는 연세대학교 최초의 스포츠 통계 분석 학회, <span class="gold">YSAL.</span></p>
                     <p class="about-body reveal">
-                        Yonsei Sports Analytics Lab(YSAL)은 통계적 이론과 방법에 기반하여 다양한 스포츠를 더 과학적으로 분석하는 프로젝트를 진행합니다.
+                        Yonsei Sports Analytics Lab(YSAL)은 통계적 이론과 방법에 기반하여 다양한 스포츠를 분석하는 프로젝트를 진행합니다.
                         축구, 농구, 야구, 이스포츠 네 개의 팀으로 구성되어 있으며, 스포츠 구단 및 기업과의 협업을 적극적으로 이어가고 있습니다.
                     </p>
                 </div>
@@ -134,22 +151,22 @@
                 <a class="team reveal" href="/teams/soccer">
                     <img src="images/soccer_main.png" alt="">
                     <span class="label num">01</span>
-                    <div class="team-meta"><span class="label">Soccer</span><h3>축구<small>→</small></h3><p>시스템 축구를 데이터로 읽는 팀</p></div>
+                    <div class="team-meta"><span class="label">Soccer</span><h3>축구<small>→</small></h3><p>Reading the system game through data</p></div>
                 </a>
                 <a class="team reveal" href="/teams/basketball">
                     <img src="images/basketball_main.png" alt="">
                     <span class="label num">02</span>
-                    <div class="team-meta"><span class="label">Basketball</span><h3>농구<small>→</small></h3><p>데이터로 코트를 읽는 팀</p></div>
+                    <div class="team-meta"><span class="label">Basketball</span><h3>농구<small>→</small></h3><p>Reading the court with data</p></div>
                 </a>
                 <a class="team reveal" href="/teams/baseball">
                     <img src="images/baseball_main.png" alt="">
                     <span class="label num">03</span>
-                    <div class="team-meta"><span class="label">Baseball</span><h3>야구<small>→</small></h3><p>MLB Statcast로 야구 속 질문에 답하는 팀</p></div>
+                    <div class="team-meta"><span class="label">Baseball</span><h3>야구<small>→</small></h3><p>Answering baseball&rsquo;s questions with Statcast</p></div>
                 </a>
                 <a class="team reveal" href="/teams/esports">
                     <img src="images/esports_main.jpg" alt="">
                     <span class="label num">04</span>
-                    <div class="team-meta"><span class="label">Esports</span><h3>이스포츠<small>→</small></h3><p>경기 데이터에서 전술적 인사이트를 찾는 팀</p></div>
+                    <div class="team-meta"><span class="label">Esports</span><h3>이스포츠<small>→</small></h3><p>Finding tactical insight in game data</p></div>
                 </a>
             </div>
         </div>
@@ -162,7 +179,7 @@
                 <div>
                     <p class="label"><span class="star">✦</span> Programs</p>
                     <h2>YSAL at a Glance</h2>
-                    <p>기초 교육부터 구단 협업 프로젝트까지, 한 학기 동안 이렇게 활동합니다.</p>
+                    <p>한 학기 동안의 활동</p>
                 </div>
                 <a class="more" href="/activities">활동 더 보기 →</a>
             </div>
@@ -186,14 +203,14 @@
                 <article class="program reveal">
                     <span class="label">04</span>
                     <h3>소모임<em>Small Groups</em></h3>
-                    <p>분석 밖에서도 함께 뛰고, 겨루고, 응원하는 학회원 소모임입니다.</p>
+                    <p>풋살, PC방 내전, 스포츠 관람 등 학회원 소모임을 운영합니다.</p>
                     <div class="chips"><span>풋살</span><span>PC방 내전</span><span>스포츠 관람</span></div>
                 </article>
                 <article class="program reveal">
                     <span class="label">05</span>
                     <h3>학술 스터디<em>Study Groups</em></h3>
                     <p>학부 수업을 바탕으로 스포츠 데이터 분석에 필요한 학술적 지식을 쌓습니다.</p>
-                    <div class="chips"><span>프로그래밍</span><span>데이터 시각화</span><span>논문 리뷰</span><span>통계학</span><span>세이버메트릭스</span></div>
+                    <div class="chips"><span>통계학</span><span>프로그래밍</span><span>AI·LLM 논문</span><span>스포츠 논문</span><span>세이버메트릭스</span><span>DataVis</span></div>
                 </article>
                 <article class="program reveal">
                     <span class="label">06</span>

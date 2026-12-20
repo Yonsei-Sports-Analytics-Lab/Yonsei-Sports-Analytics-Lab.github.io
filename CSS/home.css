@@ -585,3 +585,49 @@ body { font-variant-numeric: tabular-nums; }
 .team-body .summary li { counter-increment: s; position: relative; padding-left: 38px; font-size: 16px; line-height: 1.8; color: rgba(244,244,242,.82); }
 .team-body .summary li::before { content: "0" counter(s); position: absolute; left: 0; top: 1px; font-weight: 800; color: var(--gold); }
 .event .label { color: var(--muted); font-size: 13px; }
+
+/* Hero: 포스터 라인아트 실루엣 — 경기장 위 한 줄로 선 라인업 */
+.hero-sil {
+  position: absolute; z-index: 1; pointer-events: none;
+  right: 2%; bottom: 17%; width: 50%;
+  display: flex; align-items: flex-end; justify-content: flex-end;
+}
+.hero-sil img { display: block; width: auto; opacity: .55; filter: drop-shadow(0 0 6px rgba(255,255,255,.12)); }
+.hero-sil .s-baseball   { height: clamp(190px, 37vh, 360px); margin-right: -3%; }
+.hero-sil .s-soccer     { height: clamp(180px, 34vh, 330px); margin-right: -2%; }
+.hero-sil .s-basketball { height: clamp(200px, 39vh, 380px); margin-right: -1%; }
+.hero-sil .s-esports    { height: clamp(120px, 23vh, 230px); }
+@media (max-width: 1100px) { .hero-sil { width: 62%; opacity: .7; } }
+@media (max-width: 900px) {
+  .hero-sil { width: auto; right: 4%; top: 84px; bottom: auto; opacity: .55; }
+  .hero-sil .s-baseball, .hero-sil .s-esports { display: none; }
+  .hero-sil .s-soccer { height: 150px; }
+  .hero-sil .s-basketball { height: 170px; }
+}
+
+/* Activities: 스터디 카드 */
+.studies { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.study { display: flex; flex-direction: column; padding: 30px 30px 26px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--card); }
+.study-top { display: flex; align-items: center; gap: 12px; }
+.study-num { font-weight: 800; color: var(--gold); font-size: 15px; }
+.study-tag { font-size: 12.5px; font-weight: 700; color: var(--gold); border: 1px solid rgba(255,194,51,.5); border-radius: 999px; padding: 4px 11px; }
+.study h3 { margin-top: 18px; font-size: 26px; font-weight: 900; letter-spacing: -0.03em; }
+.study-fit { margin-top: 6px; font-size: 15px; font-weight: 600; color: var(--text); opacity: .85; }
+.study-goal { margin-top: 14px; font-size: 15px; line-height: 1.75; color: var(--muted); }
+.study .chips { margin-top: 16px; }
+.study-stats { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: auto; padding-top: 26px; }
+.study-stats li { border-top: 2px solid rgba(255,194,51,.7); padding-top: 12px; }
+.study-stats b { display: block; font-size: 26px; font-weight: 900; letter-spacing: -0.02em; }
+.study-stats b small { font-size: 14px; font-weight: 700; margin-left: 2px; }
+.study-stats span { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); line-height: 1.45; }
+@media (max-width: 820px) { .studies { grid-template-columns: 1fr; } .study { padding: 24px 22px; } }
+
+/* 사람 사진은 컬러로 (흑백 · 도트 처리 해제) */
+.subhero-img {
+  filter: none; opacity: .9;
+  -webkit-mask: linear-gradient(90deg, transparent 0%, #000 38%); mask: linear-gradient(90deg, transparent 0%, #000 38%);
+  -webkit-mask-composite: source-over; mask-composite: add;
+}
+.subhero-img.people { opacity: .9; }
+.event img { filter: none; }
+@media (max-width: 820px) { .subhero-img { opacity: .35; } }
